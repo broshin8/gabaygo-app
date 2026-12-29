@@ -1,0 +1,1869 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GabayGo — Your Guide to Real-Life Essentials</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="13820f3c3ceb1562===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'trust-navy': '#1E3A8A',
+        'royal-blue': '#2563EB',
+        'sky-accent': '#0284C7',
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'success-container': '#DCFCE7',
+        'on-success-container': '#14532D',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FEF3C7',
+        'on-warning-container': '#78350F',
+        'light-primary': '#1E3A8A',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#2563EB',
+        'light-on-primary-container': '#FFFFFF',
+        'light-secondary': '#0369A1',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#E0F2FE',
+        'light-on-secondary-container': '#0C4A6E',
+        'light-tertiary': '#334155',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#F1F5F9',
+        'light-on-tertiary-container': '#0F172A',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FEE2E2',
+        'light-on-error-container': '#7F1D1D',
+        'light-background': '#F8FAFC',
+        'light-on-background': '#0F172A',
+        'light-surface': '#F8FAFC',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F1F5F9',
+        'light-surface-container': '#E2E8F0',
+        'light-surface-container-high': '#CBD5E1',
+        'light-on-surface': '#0F172A',
+        'light-on-surface-variant': '#475569',
+        'light-outline': '#64748B',
+        'light-outline-variant': '#CBD5E1',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '12px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        '2xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '32px',
+      },
+      fontFamily: {
+        'display': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'headline': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'title': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'body': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'label': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '800' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '800' }],
+        'headline-lg': ['24px', { lineHeight: '32px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '28px', letterSpacing: '-0.1px', fontWeight: '700' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '600' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Source+Code+Pro:wght@500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+    html[data-text-scale="sm"] { font-size: 14px; }
+    html[data-text-scale="md"] { font-size: 16px; }
+    html[data-text-scale="lg"] { font-size: 18px; }
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+  </style>
+</head>
+<body class="bg-light-surface-container-low text-light-on-surface font-body antialiased min-h-screen">
+
+  <!-- Outer Responsive Shell -->
+  <div id="app-shell" class="min-h-screen flex flex-col items-center justify-start md:py-gutter-lg transition-colors duration-state-change">
+
+    <!-- Desktop View Toggle & Accessibility Bar (visible on md+ or toggleable) -->
+    <div id="desktop-controls-bar" class="hidden md:flex w-full max-w-4xl items-center justify-between px-gutter-lg py-gutter-sm mb-gutter-md bg-light-surface-container-lowest border border-light-outline-variant rounded-lg shadow-sm">
+      <div class="flex items-center gap-gutter-sm">
+        <span class="material-symbols-outlined text-light-primary text-[20px]" aria-hidden="true">explore</span>
+        <span class="font-title text-title-md text-light-primary" data-design-text-token="title-md">GabayGo Preview Controls</span>
+      </div>
+      <div class="flex items-center gap-gutter-md">
+        <!-- Text Size Scaler -->
+        <div class="flex items-center gap-gutter-xs bg-light-surface-container-low p-gutter-xs rounded-md" role="group" aria-label="Text size">
+          <span class="font-label text-label-sm text-light-on-surface-variant px-gutter-xs" data-design-text-token="label-sm">Text:</span>
+          <button type="button" onclick="setTextScale(&#39;sm&#39;)" data-scale-btn="sm" class="px-gutter-sm py-gutter-xs rounded-sm font-label text-label-sm transition-colors duration-state-change">S</button>
+          <button type="button" onclick="setTextScale(&#39;md&#39;)" data-scale-btn="md" class="px-gutter-sm py-gutter-xs rounded-sm font-label text-label-sm transition-colors duration-state-change">M</button>
+          <button type="button" onclick="setTextScale(&#39;lg&#39;)" data-scale-btn="lg" class="px-gutter-sm py-gutter-xs rounded-sm font-label text-label-sm transition-colors duration-state-change">L</button>
+        </div>
+        <!-- Desktop/Mobile Frame Toggle -->
+        <button type="button" id="viewport-toggle-btn" onclick="toggleViewportMode()" class="inline-flex items-center gap-gutter-xs min-h-[36px] px-gutter-md py-gutter-xs rounded-md bg-light-secondary-container text-light-on-secondary-container font-label text-label-md hover:bg-light-surface-container transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-[18px]" id="viewport-toggle-icon" aria-hidden="true">desktop_windows</span>
+          <span id="viewport-toggle-label" data-design-text-token="label-md">Expand Desktop View</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- App Frame Wrapper (Centered phone frame on desktop, full width on mobile or when expanded) -->
+    <div id="phone-frame" class="w-full max-w-[430px] min-h-screen md:min-h-[820px] bg-light-surface md:rounded-2xl md:border md:border-light-outline-variant md:shadow-xl flex flex-col relative overflow-x-hidden">
+
+      <!-- ========================================================= -->
+      <!-- SCREEN 1: WELCOME / ONBOARDING                            -->
+      <!-- ========================================================= -->
+      <section id="screen-welcome" class="flex-1 flex flex-col justify-between p-gutter-xl bg-light-surface min-h-screen md:min-h-[820px]">
+        <div class="flex flex-col gap-gutter-lg pt-gutter-md">
+          <!-- Brand Header -->
+          <div class="flex items-center justify-between">
+            <div class="flex items-center gap-gutter-sm">
+              <!-- GabayGo Compass/Document SVG Logo -->
+              <div class="w-11 h-11 rounded-lg bg-light-primary flex items-center justify-center shadow-sm">
+                <svg class="w-6 h-6 text-light-on-primary" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                  <polyline points="14 2 14 8 20 8"></polyline>
+                  <circle cx="12" cy="14" r="3"></circle>
+                  <path d="m12 11 1 2-1 1-1-1 1-2z" fill="currentColor"></path>
+                </svg>
+              </div>
+              <div>
+                <h1 class="font-headline text-headline-lg text-light-primary" data-design-text-token="headline-lg">GabayGo</h1>
+              </div>
+            </div>
+            <span class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm" data-design-text-token="label-sm">
+              🇵🇭 Philippines
+            </span>
+          </div>
+
+          <!-- Tagline & Subtitle -->
+          <div class="flex flex-col gap-gutter-sm">
+            <h2 class="font-display text-display-lg-mobile text-light-on-surface text-balance" data-design-text-token="display-lg-mobile">
+              Your Guide to Real-Life Essentials.
+            </h2>
+            <p class="font-body text-body-lg text-light-on-surface-variant text-pretty" data-design-text-token="body-lg">
+              Learn the steps. Prepare with confidence. Move forward.
+            </p>
+          </div>
+
+          <!-- Illustration Card -->
+          <div class="bg-light-surface-container-lowest rounded-lg border border-light-outline-variant p-gutter-md shadow-sm overflow-hidden">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrCNGscyCRF78uZxyTlt9htGOM0nJkhcju6Hvbk72CHUYGSfvQ5PUPReDwjIZynQpR9vV7o0muMXl120I0AK6uOHWsheyC0jB7m_yF4Pjdb-8uxnkVNqsjFEwFdMm9dKtyvM1Zcwiy05tr0dICxZ2zBXVrgaRXk5HerZ85XQA-nfFikh4mCJazZ8mzz1_vm-VphL_nc1_zCynwgam5W6EbmuYmGlsPVlbReg1TFDUrP88EyrKOHqSwI-cI8" alt="First-time Filipino applicant preparing documents with GabayGo" class="w-full h-48 object-cover rounded-md" data-stitch-original-src="72d839f7566cadd2===../../images/gabaygo_welcome.jpg">
+            <div class="pt-gutter-md flex items-center justify-between gap-gutter-sm">
+              <div class="flex items-center gap-gutter-sm">
+                <span class="material-symbols-outlined text-light-primary-container text-[20px]" aria-hidden="true">fact_check</span>
+                <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">12 Verified Guides &amp; Checklists</span>
+              </div>
+              <span class="font-label text-label-sm text-light-secondary bg-light-secondary-container px-gutter-sm py-gutter-xs rounded-full" data-design-text-token="label-sm">Free Guide</span>
+            </div>
+          </div>
+
+          <!-- Educational Disclaimer -->
+          <div class="bg-light-secondary-container/60 border border-light-outline-variant rounded-lg p-gutter-md flex items-start gap-gutter-sm">
+            <span class="material-symbols-outlined text-light-secondary text-[20px] shrink-0 mt-0.5" aria-hidden="true">info</span>
+            <p class="font-body text-body-sm text-light-on-secondary-container text-pretty" data-design-text-token="body-sm">
+              <strong>Educational Guide Only:</strong> GabayGo is not an official Philippine government agency. It does not process applications, accept payments, or issue official documents.
+            </p>
+          </div>
+        </div>
+
+        <!-- Primary & Guest Actions -->
+        <div class="flex flex-col gap-gutter-sm pt-gutter-lg pb-gutter-sm">
+          <button type="button" onclick="enterApp()" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="w-full inline-flex items-center justify-center gap-gutter-sm min-h-[48px] px-gutter-xl py-gutter-md rounded-md bg-light-primary-container text-light-on-primary-container font-label text-label-lg shadow-sm hover:bg-light-primary transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">Get Started</span>
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">arrow_forward</span>
+          </button>
+          <button type="button" onclick="enterApp()" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="w-full inline-flex items-center justify-center min-h-[44px] px-gutter-lg py-gutter-sm rounded-md bg-light-surface-container-lowest text-light-primary border border-light-outline-variant font-label text-label-lg hover:bg-light-surface-container-low transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">Continue as Guest</span>
+          </button>
+        </div>
+      </section>
+
+      <!-- ========================================================= -->
+      <!-- MAIN APP SHELL (Screens 2–9)                              -->
+      <!-- ========================================================= -->
+      <div id="main-shell" hidden class="flex-1 flex flex-col min-h-screen md:min-h-[820px]">
+
+        <!-- Top App Bar -->
+        <header id="top-app-bar" class="sticky top-0 z-30 bg-light-primary text-light-on-primary px-gutter-lg py-gutter-md flex items-center justify-between shadow-sm">
+          <div class="flex items-center gap-gutter-sm">
+            <button id="header-back-btn" type="button" onclick="goBack()" hidden aria-label="Go back" class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-light-on-primary/15 text-light-on-primary hover:bg-light-on-primary/25 transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-[20px]" aria-hidden="true">arrow_back</span>
+            </button>
+            <div id="header-brand-mark" class="flex items-center gap-gutter-sm">
+              <svg class="w-6 h-6 text-light-on-primary" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                <polyline points="14 2 14 8 20 8"></polyline>
+                <circle cx="12" cy="14" r="3"></circle>
+              </svg>
+              <span id="header-title" class="font-headline text-title-lg text-light-on-primary" data-design-text-token="title-lg">GabayGo</span>
+            </div>
+          </div>
+
+          <div class="flex items-center gap-gutter-sm">
+            <span class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-light-on-primary/15 text-light-on-primary font-label text-label-sm" data-design-text-token="label-sm">
+              🇵🇭 Philippines
+            </span>
+          </div>
+        </header>
+
+        <!-- Educational Micro-Banner (Persistent) -->
+        <div class="bg-light-secondary-container text-light-on-secondary-container px-gutter-lg py-gutter-xs border-b border-light-outline-variant flex items-center gap-gutter-xs">
+          <span class="material-symbols-outlined text-[16px] shrink-0" aria-hidden="true">school</span>
+          <p class="font-body text-body-sm text-pretty" data-design-text-token="body-sm" data-i18n="disclaimerShort">
+            Educational guide only — not an official PH government agency.
+          </p>
+        </div>
+
+        <!-- Scrollable Main Content -->
+        <main id="main-content" class="flex-1 overflow-y-auto pb-24">
+
+          <!-- ------------------------------------------------------- -->
+          <!-- SCREEN 2: HOME DASHBOARD (Procedure Selection)          -->
+          <!-- ------------------------------------------------------- -->
+          <section id="view-home" class="p-gutter-lg flex flex-col gap-gutter-lg">
+            <!-- Greeting Banner -->
+            <div class="bg-light-surface-container-lowest rounded-lg p-gutter-lg border border-light-outline-variant shadow-sm flex flex-col gap-gutter-xs">
+              <p class="font-label text-label-md text-light-primary-container" data-design-text-token="label-md" data-i18n="homeEyebrow">First-Time Applicant Guide</p>
+              <h2 class="font-headline text-headline-md text-light-on-surface text-balance" data-design-text-token="headline-md" data-i18n="homeGreeting">
+                What would you like to accomplish today?
+              </h2>
+            </div>
+
+            <!-- Dynamic Continue Your Guide Card -->
+            <article id="continue-guide-card" class="bg-light-primary text-light-on-primary rounded-lg p-gutter-lg shadow-sm flex flex-col gap-gutter-md">
+              <div class="flex items-start justify-between gap-gutter-sm">
+                <div class="flex flex-col gap-gutter-xs">
+                  <span class="font-label text-label-sm text-light-on-primary/80" data-design-text-token="label-sm" data-i18n="continueLabel">Continue Your Guide</span>
+                  <h3 id="continue-title" class="font-title text-title-lg text-light-on-primary" data-design-text-token="title-lg">Philippine National ID (PhilSys / PSA)</h3>
+                </div>
+                <span id="continue-percent" class="px-gutter-sm py-gutter-xs rounded-full bg-light-on-primary/20 font-label text-label-sm tabular-nums" data-design-text-token="label-sm">25%</span>
+              </div>
+              <div class="w-full h-2 rounded-full bg-light-on-primary/20 overflow-hidden">
+                <div id="continue-bar" class="h-full bg-light-on-primary rounded-full transition-all duration-surface-enter" style="width: 25%"></div>
+              </div>
+              <div class="flex items-center gap-gutter-sm">
+                <button type="button" onclick="resumeActiveGuide()" class="flex-1 min-h-[44px] px-gutter-md py-gutter-sm rounded-md bg-light-surface-container-lowest text-light-primary font-label text-label-md hover:bg-light-surface-container-low transition-colors duration-state-change">
+                  <span data-design-text-token="label-md" data-i18n="resumeStepBtn">Resume Step Guide</span>
+                </button>
+                <button type="button" onclick="openOfficesForActive()" class="min-h-[44px] px-gutter-md py-gutter-sm rounded-md bg-light-on-primary/15 text-light-on-primary font-label text-label-md hover:bg-light-on-primary/25 inline-flex items-center gap-gutter-xs transition-colors duration-state-change">
+                  <span class="material-symbols-outlined text-[18px]" aria-hidden="true">location_on</span>
+                  <span data-design-text-token="label-md">Offices</span>
+                </button>
+              </div>
+            </article>
+
+            <!-- Search Bar -->
+            <form data-component-id="searchbar-standard" data-component-type="searchbar" data-component-variant="standard" role="search" onsubmit="event.preventDefault()" class="w-full flex items-center bg-light-surface-container-lowest border border-light-outline-variant rounded-md px-gutter-md min-h-[44px] shadow-sm focus-within:border-light-primary-container">
+              <span class="material-symbols-outlined text-light-outline text-[20px] mr-gutter-sm" aria-hidden="true">search</span>
+              <input id="procedure-search" type="search" oninput="filterProcedures()" aria-label="Search procedures, acronyms, or keywords" placeholder="Search procedure or agency (LTO, BIR, DFA, PSA)..." class="w-full border-0 bg-transparent p-0 font-body text-body-md text-light-on-surface placeholder:text-light-outline focus:ring-0">
+            </form>
+
+            <!-- Horizontal Category Filter Pills -->
+            <div id="category-pills" class="flex items-center gap-gutter-sm overflow-x-auto no-scrollbar pb-gutter-xs" role="tablist" aria-label="Procedure categories">
+              <!-- Populated by JS -->
+            </div>
+
+            <!-- Procedure Cards Grid -->
+            <div id="procedures-grid" class="grid grid-cols-1 gap-gutter-md">
+              <!-- Populated by JS -->
+            </div>
+
+            <!-- Empty Search State -->
+            <div id="procedures-empty" hidden class="bg-light-surface-container-lowest rounded-lg p-gutter-xl border border-light-outline-variant text-center flex flex-col items-center gap-gutter-sm">
+              <span class="material-symbols-outlined text-light-outline text-[36px]" aria-hidden="true">search_off</span>
+              <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">No matching procedures</h3>
+              <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Try searching another keyword like PSA, LTO, NBI, or PhilHealth.</p>
+              <button type="button" onclick="resetProcedureFilters()" class="min-h-[44px] px-gutter-lg py-gutter-sm rounded-md bg-light-secondary-container text-light-on-secondary-container font-label text-label-md">
+                <span data-design-text-token="label-md">Show All 12 Guides</span>
+              </button>
+            </div>
+          </section>
+
+          <!-- ------------------------------------------------------- -->
+          <!-- SCREEN 3: GUIDE DETAILS                                 -->
+          <!-- ------------------------------------------------------- -->
+          <section id="view-guide-detail" hidden class="p-gutter-lg flex flex-col gap-gutter-lg">
+            <div id="guide-detail-content" class="flex flex-col gap-gutter-lg">
+              <!-- Populated by JS -->
+            </div>
+          </section>
+
+          <!-- ------------------------------------------------------- -->
+          <!-- SCREEN 4: STEP-BY-STEP INTERACTIVE GUIDE                -->
+          <!-- ------------------------------------------------------- -->
+          <section id="view-step-guide" hidden class="p-gutter-lg flex flex-col gap-gutter-lg">
+            <div id="step-guide-content" class="flex flex-col gap-gutter-lg">
+              <!-- Populated by JS -->
+            </div>
+          </section>
+
+          <!-- ------------------------------------------------------- -->
+          <!-- SCREEN 5: REQUIREMENTS CHECKLIST                        -->
+          <!-- ------------------------------------------------------- -->
+          <section id="view-checklist" hidden class="p-gutter-lg flex flex-col gap-gutter-lg">
+            <div id="checklist-content" class="flex flex-col gap-gutter-lg">
+              <!-- Populated by JS -->
+            </div>
+          </section>
+
+          <!-- ------------------------------------------------------- -->
+          <!-- SCREEN 6: NEARBY OFFICES & LOCATIONS                    -->
+          <!-- ------------------------------------------------------- -->
+          <section id="view-offices" hidden class="p-gutter-lg flex flex-col gap-gutter-lg">
+            <!-- Location Permission & City Selector Card -->
+            <div class="bg-light-surface-container-lowest rounded-lg p-gutter-lg border border-light-outline-variant shadow-sm flex flex-col gap-gutter-md">
+              <div class="flex items-start justify-between gap-gutter-sm">
+                <div>
+                  <h2 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Nearby Offices</h2>
+                  <p id="location-status-text" class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">
+                    Showing demonstration branches in Quezon City.
+                  </p>
+                </div>
+                <button type="button" onclick="requestGpsLocation()" class="inline-flex items-center gap-gutter-xs min-h-[40px] px-gutter-md py-gutter-xs rounded-md bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm hover:bg-light-surface-container transition-colors duration-state-change">
+                  <span class="material-symbols-outlined text-[16px]" aria-hidden="true">my_location</span>
+                  <span data-design-text-token="label-sm">Use GPS</span>
+                </button>
+              </div>
+
+              <!-- Manual Philippine City Selector -->
+              <div class="flex flex-col gap-gutter-xs">
+                <label for="city-selector" class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Select Philippine City</label>
+                <select id="city-selector" onchange="changeCity(this.value)" class="w-full min-h-[44px] rounded-md border border-light-outline-variant bg-light-surface text-light-on-surface font-body text-body-md px-gutter-md focus:border-light-primary-container focus:ring-0">
+                  <option value="Quezon City">Quezon City</option>
+                  <option value="Manila">Manila</option>
+                  <option value="Makati">Makati</option>
+                  <option value="Pasig">Pasig</option>
+                  <option value="Cebu City">Cebu City</option>
+                  <option value="Davao City">Davao City</option>
+                </select>
+              </div>
+            </div>
+
+            <!-- Demonstration Data Notice -->
+            <div class="bg-warning-container text-on-warning-container rounded-lg p-gutter-md flex items-start gap-gutter-sm">
+              <span class="material-symbols-outlined text-[20px] shrink-0 mt-0.5" aria-hidden="true">warning</span>
+              <p class="font-body text-body-sm text-pretty" data-design-text-token="body-sm">
+                <strong>Demonstration Data:</strong> Sample branch locations and hours are for educational preview. Always verify exact schedules on official <span class="font-mono text-mono-sm">.gov.ph</span> portals before visiting.
+              </p>
+            </div>
+
+            <!-- Stylized Interactive Vector Map -->
+            <div class="bg-light-surface-container-lowest rounded-lg border border-light-outline-variant shadow-sm overflow-hidden">
+              <div class="px-gutter-md py-gutter-sm border-b border-light-outline-variant flex items-center justify-between bg-light-surface-container-low">
+                <span class="font-label text-label-md text-light-on-surface" id="map-city-label" data-design-text-token="label-md">Quezon City Map Preview</span>
+                <span class="font-label text-label-sm text-light-secondary" data-design-text-token="label-sm">Tap a pin to inspect</span>
+              </div>
+              <div class="relative w-full h-52 bg-light-secondary-container/40">
+                <svg id="offices-vector-map" viewBox="0 0 400 210" class="w-full h-full" role="img" aria-label="Interactive map of nearby government office branches">
+                  <!-- Stylized City Grid & Roads -->
+                  <rect width="400" height="210" fill="#E0F2FE" fill-opacity="0.35"></rect>
+                  <path d="M0 55 H400 M0 115 H400 M0 165 H400 M85 0 V210 M195 0 V210 M310 0 V210" stroke="#CBD5E1" stroke-width="2"></path>
+                  <path d="M20 190 Q140 120 240 115 T390 40" stroke="#93C5FD" stroke-width="6" fill="none" stroke-linecap="round"></path>
+                  <path d="M60 15 L195 115 L350 185" stroke="#FFFFFF" stroke-width="4" fill="none"></path>
+                  <circle cx="195" cy="115" r="7" fill="#2563EB" fill-opacity="0.25"></circle>
+                  <circle cx="195" cy="115" r="4" fill="#1E3A8A"></circle>
+                  <text x="204" y="128" font-size="9" font-family="Plus Jakarta Sans, sans-serif" font-weight="700" fill="#1E3A8A">You</text>
+                  <!-- Pins injected by JS -->
+                  <g id="map-pins-layer"></g>
+                </svg>
+              </div>
+            </div>
+
+            <!-- Office Search & Filter Chips -->
+            <div class="flex flex-col gap-gutter-sm">
+              <form role="search" onsubmit="event.preventDefault()" class="w-full flex items-center bg-light-surface-container-lowest border border-light-outline-variant rounded-md px-gutter-md min-h-[44px] shadow-sm focus-within:border-light-primary-container">
+                <span class="material-symbols-outlined text-light-outline text-[20px] mr-gutter-sm" aria-hidden="true">search</span>
+                <input id="office-search" type="search" oninput="renderOffices()" aria-label="Search office branches or agencies" placeholder="Filter by agency or branch name..." class="w-full border-0 bg-transparent p-0 font-body text-body-md text-light-on-surface placeholder:text-light-outline focus:ring-0">
+              </form>
+
+              <div id="office-filter-chips" class="flex items-center gap-gutter-sm overflow-x-auto no-scrollbar pb-gutter-xs">
+                <!-- Populated by JS -->
+              </div>
+            </div>
+
+            <!-- Office Cards List -->
+            <div id="offices-list" class="flex flex-col gap-gutter-md">
+              <!-- Populated by JS -->
+            </div>
+          </section>
+
+          <!-- ------------------------------------------------------- -->
+          <!-- SCREEN 7: OFFICIAL & TRUSTED RESOURCES HUB              -->
+          <!-- ------------------------------------------------------- -->
+          <section id="view-resources" hidden class="p-gutter-lg flex flex-col gap-gutter-lg">
+            <div class="bg-light-primary text-light-on-primary rounded-lg p-gutter-lg shadow-sm flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-sm text-light-on-primary/80" data-design-text-token="label-sm">Verified .gov.ph Directory</span>
+              <h2 class="font-headline text-headline-md text-light-on-primary" data-design-text-token="headline-md">Official &amp; Trusted Resources</h2>
+              <p class="font-body text-body-sm text-light-on-primary/90 text-pretty" data-design-text-token="body-sm">
+                Always transact directly through official Philippine government portals and appointment systems.
+              </p>
+            </div>
+
+            <!-- Anti-Fixer Verification Tips -->
+            <article class="bg-light-surface-container-lowest rounded-lg p-gutter-lg border border-light-outline-variant shadow-sm flex flex-col gap-gutter-sm">
+              <div class="flex items-center gap-gutter-sm">
+                <span class="material-symbols-outlined text-light-primary-container text-[22px]" aria-hidden="true">verified_user</span>
+                <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Anti-Fixer Verification Tips</h3>
+              </div>
+              <ul class="flex flex-col gap-gutter-xs font-body text-body-sm text-light-on-surface-variant list-disc pl-5">
+                <li data-design-text-token="body-sm">Check that the website ends in <span class="font-mono text-mono-sm text-light-primary">.gov.ph</span> before entering personal details.</li>
+                <li data-design-text-token="body-sm">Never pay &#34;fixers&#34; or unauthorized middlemen outside official agency cashier windows or authorized payment partners.</li>
+                <li data-design-text-token="body-sm">Official appointments are booked directly by you through agency portals—keep your reference number private.</li>
+              </ul>
+            </article>
+
+            <!-- Categorized Official Portals -->
+            <div id="resources-list" class="flex flex-col gap-gutter-lg">
+              <!-- Populated by JS -->
+            </div>
+          </section>
+
+          <!-- ------------------------------------------------------- -->
+          <!-- SCREEN 8: MY PROGRESS                                   -->
+          <!-- ------------------------------------------------------- -->
+          <section id="view-progress" hidden class="p-gutter-lg flex flex-col gap-gutter-lg">
+            <h2 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">My Progress</h2>
+
+            <!-- Summary Counts -->
+            <div class="grid grid-cols-2 gap-gutter-md">
+              <div class="bg-light-surface-container-lowest rounded-lg p-gutter-lg border border-light-outline-variant shadow-sm flex flex-col gap-gutter-xs">
+                <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">In Progress</span>
+                <span id="progress-inprogress-count" class="font-display text-display-lg-mobile text-light-primary-container tabular-nums" data-design-text-token="display-lg-mobile">1</span>
+              </div>
+              <div class="bg-light-surface-container-lowest rounded-lg p-gutter-lg border border-light-outline-variant shadow-sm flex flex-col gap-gutter-xs">
+                <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Completed</span>
+                <span id="progress-completed-count" class="font-display text-display-lg-mobile text-success tabular-nums" data-design-text-token="display-lg-mobile">0</span>
+              </div>
+            </div>
+
+            <div id="progress-list" class="flex flex-col gap-gutter-md">
+              <!-- Populated by JS -->
+            </div>
+          </section>
+
+          <!-- ------------------------------------------------------- -->
+          <!-- SCREEN 9: PROFILE & SETTINGS                            -->
+          <!-- ------------------------------------------------------- -->
+          <section id="view-profile" hidden class="p-gutter-lg flex flex-col gap-gutter-lg">
+            <div class="bg-light-surface-container-lowest rounded-lg p-gutter-lg border border-light-outline-variant shadow-sm flex items-center gap-gutter-md">
+              <div class="w-12 h-12 rounded-full bg-light-secondary-container text-light-on-secondary-container flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined text-[24px]" aria-hidden="true">person</span>
+              </div>
+              <div>
+                <h2 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">Guest Applicant</h2>
+                <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Local device progress saved automatically</p>
+              </div>
+            </div>
+
+            <!-- Language & Text Size Settings -->
+            <div class="bg-light-surface-container-lowest rounded-lg p-gutter-lg border border-light-outline-variant shadow-sm flex flex-col gap-gutter-lg">
+              <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Preferences &amp; Accessibility</h3>
+
+              <!-- Language Toggle -->
+              <div class="flex items-center justify-between gap-gutter-md">
+                <div>
+                  <p class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">Guide Language</p>
+                  <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Switch between English and Taglish</p>
+                </div>
+                <div class="flex items-center bg-light-surface-container-low p-gutter-xs rounded-md" role="group" aria-label="Language">
+                  <button type="button" onclick="setLanguage(&#39;en&#39;)" data-lang-btn="en" class="px-gutter-md py-gutter-xs rounded-sm font-label text-label-sm transition-colors duration-state-change">English</button>
+                  <button type="button" onclick="setLanguage(&#39;taglish&#39;)" data-lang-btn="taglish" class="px-gutter-md py-gutter-xs rounded-sm font-label text-label-sm transition-colors duration-state-change">Taglish</button>
+                </div>
+              </div>
+
+              <!-- Text Size Scaler -->
+              <div class="flex items-center justify-between gap-gutter-md border-t border-light-outline-variant pt-gutter-md">
+                <div>
+                  <p class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">Text Size</p>
+                  <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Adjust reading comfort</p>
+                </div>
+                <div class="flex items-center bg-light-surface-container-low p-gutter-xs rounded-md" role="group" aria-label="Mobile text size">
+                  <button type="button" onclick="setTextScale(&#39;sm&#39;)" data-scale-btn="sm" class="px-gutter-sm py-gutter-xs rounded-sm font-label text-label-sm transition-colors duration-state-change">Small</button>
+                  <button type="button" onclick="setTextScale(&#39;md&#39;)" data-scale-btn="md" class="px-gutter-sm py-gutter-xs rounded-sm font-label text-label-sm transition-colors duration-state-change">Medium</button>
+                  <button type="button" onclick="setTextScale(&#39;lg&#39;)" data-scale-btn="lg" class="px-gutter-sm py-gutter-xs rounded-sm font-label text-label-sm transition-colors duration-state-change">Large</button>
+                </div>
+              </div>
+            </div>
+
+            <!-- About & Report Outdated Info -->
+            <div class="bg-light-surface-container-lowest rounded-lg p-gutter-lg border border-light-outline-variant shadow-sm flex flex-col gap-gutter-md">
+              <button type="button" onclick="openAboutModal()" class="w-full min-h-[44px] flex items-center justify-between text-left py-gutter-xs">
+                <div class="flex items-center gap-gutter-sm">
+                  <span class="material-symbols-outlined text-light-primary-container text-[20px]" aria-hidden="true">info</span>
+                  <span class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">About GabayGo</span>
+                </div>
+                <span class="material-symbols-outlined text-light-outline text-[20px]" aria-hidden="true">chevron_right</span>
+              </button>
+
+              <div class="border-t border-light-outline-variant pt-gutter-md flex flex-col gap-gutter-sm">
+                <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Report Outdated Info</h3>
+                <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Spotted a changed agency link or requirement? Let us know.</p>
+                <form id="report-form" onsubmit="submitReportForm(event)" class="flex flex-col gap-gutter-sm">
+                  <input id="report-topic" type="text" required placeholder="Procedure or agency (e.g. NBI Clearance)" class="w-full min-h-[44px] rounded-md border border-light-outline-variant bg-light-surface px-gutter-md font-body text-body-md text-light-on-surface focus:border-light-primary-container focus:ring-0">
+                  <textarea id="report-notes" rows="2" required placeholder="Describe what changed..." class="w-full rounded-md border border-light-outline-variant bg-light-surface p-gutter-md font-body text-body-md text-light-on-surface focus:border-light-primary-container focus:ring-0"></textarea>
+                  <button type="submit" class="min-h-[44px] px-gutter-lg py-gutter-sm rounded-md bg-light-primary-container text-light-on-primary-container font-label text-label-lg hover:bg-light-primary transition-colors duration-state-change">
+                    <span data-design-text-token="label-lg">Submit Feedback</span>
+                  </button>
+                </form>
+                <p id="report-confirmation" hidden class="font-label text-label-sm text-success" data-design-text-token="label-sm">
+                  Thank you! Your feedback has been recorded for review.
+                </p>
+              </div>
+            </div>
+
+            <!-- Prototype Reset -->
+            <button type="button" onclick="resetPrototype()" class="w-full min-h-[44px] px-gutter-lg py-gutter-sm rounded-md bg-light-error-container text-light-on-error-container font-label text-label-lg hover:opacity-90 transition-opacity duration-state-change">
+              <span data-design-text-token="label-lg">Reset Prototype &amp; Progress</span>
+            </button>
+          </section>
+
+        </main>
+
+        <!-- Persistent Bottom Navigation Bar -->
+        <nav id="bottom-nav" aria-label="Main navigation" class="sticky bottom-0 z-30 bg-light-surface-container-lowest border-t border-light-outline-variant px-gutter-xs py-gutter-xs grid grid-cols-5 gap-gutter-xs">
+          <button type="button" onclick="switchTab(&#39;home&#39;)" data-nav-tab="home" class="flex flex-col items-center justify-center min-h-[52px] rounded-md transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[22px]" aria-hidden="true">menu_book</span>
+            <span class="font-label text-label-sm" data-design-text-token="label-sm">Guides</span>
+          </button>
+          <button type="button" onclick="switchTab(&#39;progress&#39;)" data-nav-tab="progress" class="flex flex-col items-center justify-center min-h-[52px] rounded-md transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[22px]" aria-hidden="true">checklist</span>
+            <span class="font-label text-label-sm" data-design-text-token="label-sm">My Progress</span>
+          </button>
+          <button type="button" onclick="switchTab(&#39;offices&#39;)" data-nav-tab="offices" class="flex flex-col items-center justify-center min-h-[52px] rounded-md transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[22px]" aria-hidden="true">location_on</span>
+            <span class="font-label text-label-sm" data-design-text-token="label-sm">Offices</span>
+          </button>
+          <button type="button" onclick="switchTab(&#39;resources&#39;)" data-nav-tab="resources" class="flex flex-col items-center justify-center min-h-[52px] rounded-md transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[22px]" aria-hidden="true">public</span>
+            <span class="font-label text-label-sm" data-design-text-token="label-sm">Resources</span>
+          </button>
+          <button type="button" onclick="switchTab(&#39;profile&#39;)" data-nav-tab="profile" class="flex flex-col items-center justify-center min-h-[52px] rounded-md transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[22px]" aria-hidden="true">person</span>
+            <span class="font-label text-label-sm" data-design-text-token="label-sm">Profile</span>
+          </button>
+        </nav>
+
+      </div>
+    </div>
+  </div>
+
+  <!-- ========================================================= -->
+  <!-- MODAL 1: DIRECTIONS PREVIEW                               -->
+  <!-- ========================================================= -->
+  <dialog id="directions-modal" data-component-id="modal-standard" data-component-type="modal" data-component-variant="standard" aria-labelledby="dir-modal-title" class="w-full max-w-md rounded-lg bg-light-surface-container-lowest p-gutter-xl border border-light-outline-variant shadow-xl text-light-on-surface backdrop:bg-light-on-surface/50">
+    <header class="flex items-start justify-between gap-gutter-md mb-gutter-md">
+      <div>
+        <h2 id="dir-modal-title" class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">Directions Preview</h2>
+        <p id="dir-modal-subtitle" class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Demonstration route</p>
+      </div>
+      <button type="button" onclick="document.getElementById(&#39;directions-modal&#39;).close()" aria-label="Close dialog" class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-light-surface-container-low text-light-on-surface hover:bg-light-surface-container">
+        <span class="material-symbols-outlined text-[20px]" aria-hidden="true">close</span>
+      </button>
+    </header>
+    <div id="dir-modal-body" class="flex flex-col gap-gutter-sm mb-gutter-lg">
+      <!-- Populated by JS -->
+    </div>
+    <footer class="flex items-center justify-end gap-gutter-sm">
+      <button type="button" onclick="document.getElementById(&#39;directions-modal&#39;).close()" class="min-h-[44px] px-gutter-lg py-gutter-sm rounded-md bg-light-surface-container-low text-light-on-surface font-label text-label-lg">
+        <span data-design-text-token="label-lg">Close</span>
+      </button>
+      <a id="dir-google-maps-link" href="https://maps.google.com" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-gutter-xs min-h-[44px] px-gutter-lg py-gutter-sm rounded-md bg-light-primary-container text-light-on-primary-container font-label text-label-lg hover:bg-light-primary">
+        <span data-design-text-token="label-lg">Open Google Maps</span>
+        <span class="material-symbols-outlined text-[18px]" aria-hidden="true">open_in_new</span>
+      </a>
+    </footer>
+  </dialog>
+
+  <!-- ========================================================= -->
+  <!-- MODAL 2: ABOUT GABAYGO                                    -->
+  <!-- ========================================================= -->
+  <dialog id="about-modal" data-component-id="modal-standard" data-component-type="modal" data-component-variant="standard" aria-labelledby="about-modal-title" class="w-full max-w-md rounded-lg bg-light-surface-container-lowest p-gutter-xl border border-light-outline-variant shadow-xl text-light-on-surface backdrop:bg-light-on-surface/50">
+    <header class="flex items-start justify-between gap-gutter-md mb-gutter-md">
+      <div>
+        <h2 id="about-modal-title" class="font-title text-title-lg text-light-primary" data-design-text-token="title-lg">About GabayGo</h2>
+        <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Your Guide to Real-Life Essentials</p>
+      </div>
+      <button type="button" onclick="document.getElementById(&#39;about-modal&#39;).close()" aria-label="Close dialog" class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-light-surface-container-low text-light-on-surface hover:bg-light-surface-container">
+        <span class="material-symbols-outlined text-[20px]" aria-hidden="true">close</span>
+      </button>
+    </header>
+    <div class="flex flex-col gap-gutter-md mb-gutter-lg">
+      <p class="font-body text-body-md text-light-on-surface text-pretty" data-design-text-token="body-md">
+        GabayGo helps first-time Filipino applicants understand government transaction workflows, prepare required documents, and find official <span class="font-mono text-mono-sm">.gov.ph</span> portals safely.
+      </p>
+      <div class="bg-light-secondary-container text-light-on-secondary-container rounded-md p-gutter-md">
+        <p class="font-body text-body-sm text-pretty" data-design-text-token="body-sm">
+          <strong>Educational Disclaimer:</strong> GabayGo is an independent educational guide, not a Philippine government agency. It does not process applications, accept payments, or issue official IDs or clearances.
+        </p>
+      </div>
+    </div>
+    <footer class="flex justify-end">
+      <button type="button" onclick="document.getElementById(&#39;about-modal&#39;).close()" class="min-h-[44px] px-gutter-lg py-gutter-sm rounded-md bg-light-primary-container text-light-on-primary-container font-label text-label-lg">
+        <span data-design-text-token="label-lg">Got It</span>
+      </button>
+    </footer>
+  </dialog>
+
+  <script>
+    // =========================================================
+    // 1. VERIFIED PHILIPPINE PROCEDURES DATA (12 PROCEDURES)
+    // =========================================================
+    const PROCEDURES = [
+      {
+        id: 'philsys',
+        title: 'Philippine National ID (PhilSys / PSA)',
+        agency: 'PSA / PhilSys',
+        category: 'Identity & Civil',
+        icon: 'badge',
+        readTime: '4 min read',
+        verifiedDate: 'Verified Dec 2026',
+        summary: 'Prepare for your PhilSys Step 1 demographic registration and Step 2 biometric capture for the Philippine National ID.',
+        portalUrl: 'https://philsys.gov.ph',
+        portalLabel: 'Official PhilSys Portal (philsys.gov.ph)',
+        steps: [
+          { phase: 'Preparation', title: 'Gather Supporting Documents', text: 'Prepare at least one primary valid ID or PSA-issued birth certificate along with a secondary ID showing your full name and address.', tip: 'Original documents are inspected during registration; bring clear photocopies just in case.' },
+          { phase: 'Registration', title: 'Visit a PhilSys Registration Center', text: 'Go to an authorized PSA PhilSys registration center or mall-based registration booth in your city.', tip: 'Check philsys.gov.ph for active walk-in or scheduled registration centers near you.' },
+          { phase: 'Biometrics', title: 'Complete Demographic & Biometric Capture', text: 'Verify your encoded personal details carefully on the screen before your fingerprints, iris scan, and photograph are captured.', tip: 'Double-check spelling of your name, birthdate, and address before signing the confirmation.' },
+          { phase: 'Claiming', title: 'Keep Your Transaction Slip (TRN)', text: 'Store your Transaction Reference Number (TRN) slip safely to track your National ID or access your Digital National ID.', tip: 'Never share your TRN publicly on social media.' }
+        ],
+        checklist: [
+          'Original PSA Birth Certificate (if no primary photo ID)',
+          'At least one valid government-issued ID (if available)',
+          'Proof of current residential address',
+          'Black ballpen for any paper forms',
+          'Verify personal details spelling before submission'
+        ]
+      },
+      {
+        id: 'lto-new',
+        title: "Apply for a Driver's License (LTO)",
+        agency: 'LTO',
+        category: 'Driving',
+        icon: 'directions_car',
+        readTime: '6 min read',
+        verifiedDate: 'Verified Dec 2026',
+        summary: 'Step-by-step preparation from Student-Driver Permit and Theoretical Driving Course (TDC) to Non-Professional License.',
+        portalUrl: 'https://lto.gov.ph',
+        portalLabel: 'Official LTO Website (lto.gov.ph)',
+        steps: [
+          { phase: 'Account Setup', title: 'Create an LTO LTMS Portal Account', text: 'Register your personal account on the official Land Transportation Management System (LTMS) before visiting an LTO branch.', tip: 'Use an active email address you can access on your phone.' },
+          { phase: 'Training', title: 'Complete Accredited Driving Courses', text: 'Finish the Theoretical Driving Course (TDC) for a Student Permit, then the Practical Driving Course (PDC) before applying for a license.', tip: 'Only enroll in LTO-accredited driving schools.' },
+          { phase: 'Medical', title: 'Get an LTO-Accredited Medical Certificate', text: 'Visit an LTO-accredited medical clinic so your medical certificate is transmitted electronically to the LTMS system.', tip: 'Bring corrective eyeglasses if you wear them for driving.' },
+          { phase: 'Examination', title: 'Take Written & Practical Exams at LTO', text: 'Appear at your chosen LTO licensing center with your certificates, pass the automated exam, and complete the practical driving test.', tip: 'Arrive early and dress appropriately (closed shoes required).' }
+        ],
+        checklist: [
+          'Registered LTO LTMS Portal account',
+          'Student-Driver Permit (held for required period)',
+          'Theoretical & Practical Driving Course certificates',
+          'Electronic Medical Certificate from LTO-accredited clinic',
+          'Valid government ID and PSA Birth Certificate copy'
+        ]
+      },
+      {
+        id: 'lto-renewal',
+        title: "Driver's License Renewal (LTO LTMS & CDE)",
+        agency: 'LTO',
+        category: 'Driving',
+        icon: 'autorenew',
+        readTime: '4 min read',
+        verifiedDate: 'Verified Dec 2026',
+        summary: 'Complete the mandatory Comprehensive Driver’s Education (CDE) online validation exam and prepare for LTO renewal.',
+        portalUrl: 'https://lto.gov.ph',
+        portalLabel: 'LTO LTMS & CDE Portal (lto.gov.ph)',
+        steps: [
+          { phase: 'Online Prep', title: 'Log In to LTO LTMS Portal', text: 'Sign in to your LTMS account and check that your existing driver’s license record is linked.', tip: 'Keep your LTMS password saved securely.' },
+          { phase: 'CDE Exam', title: 'Pass the CDE Online Validation Exam', text: 'Review the Comprehensive Driver’s Education materials in LTMS and pass the online validation exam to generate your CDE certificate.', tip: 'Print or save a PDF copy of your CDE certificate.' },
+          { phase: 'Medical', title: 'Obtain Electronic Medical Certificate', text: 'Visit an LTO-accredited medical clinic near the renewal center for your vision and health check.', tip: 'Ensure the clinic uploads your result directly to LTMS.' },
+          { phase: 'Branch Visit', title: 'Submit Documents & Capture Biometrics', text: 'Present your expiring license, CDE certificate, and medical clearance at the LTO Licensing Center or Driver’s License Renewal Office.', tip: 'Review your printed card details before leaving the counter.' }
+        ],
+        checklist: [
+          'Current / expiring Philippine Driver’s License',
+          'CDE Online Validation Certificate (from LTMS)',
+          'Electronic Medical Certificate from accredited clinic',
+          'Active LTO LTMS Portal login credentials'
+        ]
+      },
+      {
+        id: 'nbi',
+        title: 'NBI Clearance',
+        agency: 'NBI',
+        category: 'Clearances',
+        icon: 'verified_user',
+        readTime: '4 min read',
+        verifiedDate: 'Verified Dec 2026',
+        summary: 'Book an online appointment, select your preferred NBI branch, and prepare valid IDs for biometric capture.',
+        portalUrl: 'https://clearance.nbi.gov.ph',
+        portalLabel: 'Official NBI Clearance Portal (clearance.nbi.gov.ph)',
+        steps: [
+          { phase: 'Online Booking', title: 'Register on clearance.nbi.gov.ph', text: 'Create or sign in to your NBI Clearance online account and verify your personal profile details carefully.', tip: 'Ensure your middle name and birthplace match your PSA birth certificate.' },
+          { phase: 'Appointment', title: 'Choose Branch & Schedule', text: 'Select your preferred NBI Clearance Center, pick an available date and time slot, and note your Reference Number.', tip: 'Only pay through official payment channels listed inside the NBI portal.' },
+          { phase: 'Appearance', title: 'Bring 2 Valid IDs to Your Branch', text: 'Show up on your scheduled date with your Reference Number and two valid government-issued IDs for photo and fingerprint capture.', tip: 'Avoid wearing sleeveless tops or slippers.' },
+          { phase: 'Release', title: 'Claim or Verify Status', text: 'Wait for your clearance printing or follow instructions if your record requires quality control verification.', tip: 'Check all printed details on your clearance before leaving.' }
+        ],
+        checklist: [
+          'NBI Online Appointment Reference Number',
+          '2 Valid Government-Issued IDs (originals)',
+          'Printed or screenshot copy of appointment confirmation',
+          'Black ballpen'
+        ]
+      },
+      {
+        id: 'passport',
+        title: 'Passport Application (DFA)',
+        agency: 'DFA',
+        category: 'Identity & Civil',
+        icon: 'flight_takeoff',
+        readTime: '5 min read',
+        verifiedDate: 'Verified Dec 2026',
+        summary: 'Book a DFA online appointment, prepare PSA civil registry documents, and bring valid IDs for your passport appearance.',
+        portalUrl: 'https://passport.gov.ph',
+        portalLabel: 'Official DFA Passport Portal (passport.gov.ph)',
+        steps: [
+          { phase: 'Appointment', title: 'Book Slot at passport.gov.ph', text: 'Select your preferred DFA Consular Office or Temporary Off-Site Passport Services (TOPS) location and confirm your appointment.', tip: 'DFA slots are free to book on passport.gov.ph—never buy slots from fixers.' },
+          { phase: 'Documents', title: 'Prepare PSA Birth Certificate & Valid ID', text: 'Gather your original PSA-authenticated Birth Certificate and at least one primary acceptable government ID.', tip: 'Bring clear photocopies of your IDs (front and back) on clean A4 paper.' },
+          { phase: 'Print Forms', title: 'Print Confirmed Application Packet', text: 'Print your confirmed appointment form and e-receipt sent to your email address.', tip: 'Do not fold the barcode area on your application form.' },
+          { phase: 'Consular Visit', title: 'Attend Personal Appearance', text: 'Arrive at the DFA office at least 30 minutes before your slot for document screening, encoding, and photo/biometrics capture.', tip: 'Remove contact lenses and earrings before photo capture.' }
+        ],
+        checklist: [
+          'Printed DFA Confirmed Application Form',
+          'Original PSA-authenticated Birth Certificate + photocopy',
+          'Valid Government-Issued ID (original + photocopy)',
+          'PSA Marriage Certificate (if applicable)'
+        ]
+      },
+      {
+        id: 'pnp',
+        title: 'Police Clearance (PNP NPCS)',
+        agency: 'PNP',
+        category: 'Clearances',
+        icon: 'local_police',
+        readTime: '4 min read',
+        verifiedDate: 'Verified Dec 2026',
+        summary: 'Register on the PNP National Police Clearance System (NPCS) and prepare IDs for your local police station visit.',
+        portalUrl: 'https://pnp.gov.ph',
+        portalLabel: 'Philippine National Police (pnp.gov.ph)',
+        steps: [
+          { phase: 'Online Profile', title: 'Register on PNP NPCS Portal', text: 'Create an account on the official PNP National Police Clearance System and complete your applicant profile.', tip: 'Double-check your current address and contact number.' },
+          { phase: 'Schedule', title: 'Select Police Station & Date', text: 'Pick the participating police station nearest you and select an open appointment schedule.', tip: 'Note your transaction reference number.' },
+          { phase: 'Verification', title: 'Bring 2 Valid IDs to the Station', text: 'Present your appointment reference and two original valid IDs at the police clearance desk for biometrics and photo capture.', tip: 'Arrive in neat attire.' },
+          { phase: 'Claiming', title: 'Receive Your National Police Clearance', text: 'Wait for verification and claim your printed National Police Clearance.', tip: 'Keep your receipt and verify the QR code on the clearance.' }
+        ],
+        checklist: [
+          'PNP NPCS Appointment Reference Number',
+          '2 Original Valid Government IDs',
+          'Official payment confirmation receipt (via authorized channel)'
+        ]
+      },
+      {
+        id: 'psa-birth',
+        title: 'Birth Certificate Request (PSA)',
+        agency: 'PSA',
+        category: 'Identity & Civil',
+        icon: 'description',
+        readTime: '3 min read',
+        verifiedDate: 'Verified Dec 2026',
+        summary: 'Learn how to request an official PSA Birth Certificate via CRS outlets or authorized online delivery portals.',
+        portalUrl: 'https://psa.gov.ph',
+        portalLabel: 'Philippine Statistics Authority (psa.gov.ph)',
+        steps: [
+          { phase: 'Details', title: 'Confirm Exact Civil Registry Details', text: 'Gather the full name at birth, date and place of birth, and parents’ full names as registered.', tip: 'If requesting for someone else, check authorization letter rules.' },
+          { phase: 'Channel', title: 'Choose Walk-In Appointment or Online Portal', text: 'Book a PSA Civil Registry System (CRS) outlet appointment or use PSA’s official online ordering links listed on psa.gov.ph.', tip: 'Only use delivery portals linked directly from psa.gov.ph.' },
+          { phase: 'Verification', title: 'Prepare Valid ID & Authorization (if representative)', text: 'Bring your valid government ID if claiming in person, or prepare a signed authorization letter if claiming for an immediate family member.', tip: 'Check the outlet’s operating hours before heading out.' }
+        ],
+        checklist: [
+          'Exact birth details (Full name, date, city/province, parents’ names)',
+          'Valid Government-Issued ID of requester',
+          'Confirmed PSA CRS appointment slip (for walk-in outlets)',
+          'Authorization letter + owner ID copy (if claiming for someone else)'
+        ]
+      },
+      {
+        id: 'comelec',
+        title: 'Voter Registration (COMELEC)',
+        agency: 'COMELEC',
+        category: 'Identity & Civil',
+        icon: 'how_to_vote',
+        readTime: '4 min read',
+        verifiedDate: 'Verified Dec 2026',
+        summary: 'Prepare eligibility requirements and valid IDs to register or transfer your voter record at your local COMELEC office.',
+        portalUrl: 'https://comelec.gov.ph',
+        portalLabel: 'Official COMELEC Portal (comelec.gov.ph)',
+        steps: [
+          { phase: 'Eligibility', title: 'Confirm Registration Period & Eligibility', text: 'Check comelec.gov.ph to confirm active registration schedules and verify residency requirements in your city or municipality.', tip: 'Registration is open only during announced COMELEC registration windows.' },
+          { phase: 'Forms', title: 'Download or Fill Out CEF-1 Form', text: 'Download the Application for Registration (CEF-1) from comelec.gov.ph or fill it out at the Office of the Election Officer.', tip: 'Print forms on long bond paper (8.5" x 13") if filling out in advance.' },
+          { phase: 'Biometrics', title: 'Appear in Person for Biometrics', text: 'Submit your form and valid ID showing your current address at your local COMELEC office for photo, fingerprint, and signature capture.', tip: 'Keep your acknowledgment stub for precinct verification.' }
+        ],
+        checklist: [
+          'Valid ID with photo, signature, and current address',
+          'Accomplished CEF-1 Application Form (or pen to fill out onsite)',
+          'Proof of residency (if address is not on your ID)'
+        ]
+      },
+      {
+        id: 'philhealth',
+        title: 'PhilHealth Registration',
+        agency: 'PhilHealth',
+        category: 'Taxes & Benefits',
+        icon: 'health_and_safety',
+        readTime: '4 min read',
+        verifiedDate: 'Verified Dec 2026',
+        summary: 'Register for your PhilHealth Identification Number (PIN) and Member Data Record (MDR) as a first-time member.',
+        portalUrl: 'https://philhealth.gov.ph',
+        portalLabel: 'Official PhilHealth Portal (philhealth.gov.ph)',
+        steps: [
+          { phase: 'Form Prep', title: 'Download PhilHealth Member Registration Form (PMRF)', text: 'Get the latest PMRF from philhealth.gov.ph and fill out your personal details and declared dependents.', tip: 'Write clearly in block letters if submitting a printed form.' },
+          { phase: 'Documents', title: 'Prepare Valid ID & Supporting Records', text: 'Bring at least one valid government ID or PSA Birth Certificate to verify your identity.', tip: 'If adding dependents, bring copies of their birth or marriage certificates.' },
+          { phase: 'Submission', title: 'Submit at PhilHealth Local Health Insurance Office', text: 'Submit your PMRF at a PhilHealth branch or express kiosk to receive your PIN and printed Member Data Record (MDR).', tip: 'Register an online PhilHealth Member Portal account afterward.' }
+        ],
+        checklist: [
+          'Accomplished PhilHealth Member Registration Form (PMRF)',
+          'Valid Government-Issued ID (original + photocopy)',
+          'PSA Birth Certificate copy',
+          'Dependent documents (if applicable)'
+        ]
+      },
+      {
+        id: 'sss',
+        title: 'SSS Registration',
+        agency: 'SSS',
+        category: 'Taxes & Benefits',
+        icon: 'account_balance',
+        readTime: '4 min read',
+        verifiedDate: 'Verified Dec 2026',
+        summary: 'Apply for your permanent Social Security (SS) Number online via My.SSS and prepare documents for status verification.',
+        portalUrl: 'https://sss.gov.ph',
+        portalLabel: 'Official SSS Portal (sss.gov.ph)',
+        steps: [
+          { phase: 'Online Step', title: 'Apply for an SS Number Online', text: 'Visit sss.gov.ph and use the online SS Number application facility to enter your email and personal information.', tip: 'Use a permanent personal email address, not a school or temporary work email.' },
+          { phase: 'Confirmation', title: 'Verify Email & Upload Supporting ID', text: 'Click the confirmation link sent to your email and upload a clear scan of your PSA Birth Certificate or valid primary ID.', tip: 'Save your generated SS Number slip and E-1 form as PDF.' },
+          { phase: 'Permanent Status', title: 'Complete Branch Verification if Prompted', text: 'If your status is temporary, bring your original birth certificate or primary ID to any SSS branch to upgrade to permanent status.', tip: 'Check your My.SSS account to monitor your membership status.' }
+        ],
+        checklist: [
+          'Active personal email address',
+          'Digital/clear copy of PSA Birth Certificate or valid primary ID',
+          'Saved copy of SSS Number Slip / E-1 Form'
+        ]
+      },
+      {
+        id: 'bir-tin',
+        title: 'TIN Application (BIR ORUS)',
+        agency: 'BIR',
+        category: 'Taxes & Benefits',
+        icon: 'receipt_long',
+        readTime: '5 min read',
+        verifiedDate: 'Verified Dec 2026',
+        summary: 'Understand how first-time employees, freelancers, or EO 98 applicants obtain a Taxpayer Identification Number (TIN) via BIR ORUS.',
+        portalUrl: 'https://bir.gov.ph',
+        portalLabel: 'Official BIR Portal & ORUS (bir.gov.ph)',
+        steps: [
+          { phase: 'Category', title: 'Identify Your Taxpayer Type', text: 'Determine whether you are applying for local employment (Form 1902), self-employed/professional (Form 1901), or EO 98 (Form 1904).', tip: 'Remember: a person can only have ONE TIN for life.' },
+          { phase: 'ORUS Portal', title: 'Register on BIR ORUS (Online Registration)', text: 'Access the Online Registration and Update System (ORUS) via bir.gov.ph to submit your TIN application digitally where eligible.', tip: 'If employed, coordinate with your employer’s HR first—they often initiate Form 1902.' },
+          { phase: 'Verification', title: 'Prepare Valid ID & Supporting Papers', text: 'Have a valid government ID showing your address and any employment or EO 98 supporting document ready for upload or RDO verification.', tip: 'Confirm your assigned Revenue District Office (RDO) code.' }
+        ],
+        checklist: [
+          'Valid Government-Issued ID with current address',
+          'PSA Birth Certificate copy',
+          'Correct BIR Form type (1902, 1901, or 1904)',
+          'Active email address for BIR ORUS verification'
+        ]
+      },
+      {
+        id: 'pagibig',
+        title: 'Pag-IBIG Fund Registration',
+        agency: 'Pag-IBIG',
+        category: 'Taxes & Benefits',
+        icon: 'home_work',
+        readTime: '4 min read',
+        verifiedDate: 'Verified Dec 2026',
+        summary: 'Generate your Pag-IBIG Membership ID (MID) Number online and set up your Virtual Pag-IBIG account.',
+        portalUrl: 'https://pagibigfund.gov.ph',
+        portalLabel: 'Official Pag-IBIG Fund Portal (pagibigfund.gov.ph)',
+        steps: [
+          { phase: 'Online Reg', title: 'Register via Virtual Pag-IBIG', text: 'Go to pagibigfund.gov.ph and select Membership Registration to fill out your personal and employment details.', tip: 'Keep your Registration Tracking Number (RTN) safe.' },
+          { phase: 'MID Number', title: 'Retrieve Your Permanent MID Number', text: 'After processing, retrieve your 12-digit Pag-IBIG Membership ID (MID) Number using your RTN.', tip: 'Screenshot or print your Member’s Data Form (MDF) for employer records.' },
+          { phase: 'Account', title: 'Activate Virtual Pag-IBIG', text: 'Create a Virtual Pag-IBIG account to track your contributions and savings later on.', tip: 'Ensure your mobile number is active for OTP verification.' }
+        ],
+        checklist: [
+          'Active mobile number and email address',
+          'Valid Government-Issued ID',
+          'Registration Tracking Number (RTN) saved',
+          'Printed or PDF Member’s Data Form (MDF)'
+        ]
+      }
+    ];
+
+    // =========================================================
+    // 2. SAMPLE DEMONSTRATION OFFICES BY PHILIPPINE CITY
+    // =========================================================
+    const OFFICES_BY_CITY = {
+      'Quezon City': [
+        { id: 'qc-1', name: 'PSA East Avenue CRS Outlet', agency: 'PSA', distanceKm: 1.4, address: 'East Avenue, Diliman, Quezon City', hours: 'Mon–Fri, 8:00 AM – 5:00 PM', openNow: true, mallDesk: false, services: ['Birth Certificate', 'PhilSys'], url: 'https://psa.gov.ph', pinX: 145, pinY: 75 },
+        { id: 'qc-2', name: 'LTO Quezon City Licensing Center', agency: 'LTO', distanceKm: 1.9, address: 'East Avenue, Diliman, Quezon City', hours: 'Mon–Fri, 8:00 AM – 5:00 PM', openNow: true, mallDesk: false, services: ['New License', 'Renewal'], url: 'https://lto.gov.ph', pinX: 255, pinY: 70 },
+        { id: 'qc-3', name: 'NBI Clearance Center — Ali Mall', agency: 'NBI', distanceKm: 2.6, address: 'Ali Mall, Araneta City, Cubao, Quezon City', hours: 'Mon–Sat, 9:00 AM – 5:00 PM', openNow: true, mallDesk: true, services: ['NBI Clearance'], url: 'https://clearance.nbi.gov.ph', pinX: 290, pinY: 145 },
+        { id: 'qc-4', name: 'DFA Consular Office — NCR Northeast', agency: 'DFA', distanceKm: 3.4, address: 'Ali Mall Gov’t Center, Cubao, Quezon City', hours: 'Mon–Fri, 9:00 AM – 4:00 PM', openNow: false, mallDesk: true, services: ['Passport'], url: 'https://passport.gov.ph', pinX: 110, pinY: 150 }
+      ],
+      'Manila': [
+        { id: 'mnl-1', name: 'NBI Main Clearance Center', agency: 'NBI', distanceKm: 1.2, address: 'UN Avenue, Ermita, Manila', hours: 'Mon–Fri, 8:00 AM – 5:00 PM', openNow: true, mallDesk: false, services: ['NBI Clearance'], url: 'https://clearance.nbi.gov.ph', pinX: 150, pinY: 85 },
+        { id: 'mnl-2', name: 'DFA Consular Office — Robinsons Manila', agency: 'DFA', distanceKm: 1.8, address: 'Robinsons Place Manila, Ermita, Manila', hours: 'Mon–Fri, 9:00 AM – 5:00 PM', openNow: true, mallDesk: true, services: ['Passport'], url: 'https://passport.gov.ph', pinX: 245, pinY: 130 },
+        { id: 'mnl-3', name: 'PhilHealth LHIO Manila', agency: 'PhilHealth', distanceKm: 2.7, address: 'España Blvd, Sampaloc, Manila', hours: 'Mon–Fri, 8:00 AM – 5:00 PM', openNow: true, mallDesk: false, services: ['PhilHealth PIN', 'MDR'], url: 'https://philhealth.gov.ph', pinX: 300, pinY: 65 }
+      ],
+      'Makati': [
+        { id: 'mkt-1', name: 'SSS Makati Gil Puyat Branch', agency: 'SSS', distanceKm: 1.1, address: 'Sen. Gil J. Puyat Ave, Makati City', hours: 'Mon–Fri, 8:00 AM – 5:00 PM', openNow: true, mallDesk: false, services: ['SSS Verification'], url: 'https://sss.gov.ph', pinX: 135, pinY: 80 },
+        { id: 'mkt-2', name: 'BIR RDO 47–50 Service Desk', agency: 'BIR', distanceKm: 2.1, address: 'Chino Roces Ave, Makati City', hours: 'Mon–Fri, 8:00 AM – 5:00 PM', openNow: true, mallDesk: false, services: ['TIN / ORUS Support'], url: 'https://bir.gov.ph', pinX: 260, pinY: 95 },
+        { id: 'mkt-3', name: 'Pag-IBIG Makati Branch', agency: 'Pag-IBIG', distanceKm: 2.8, address: 'Ayala Avenue Extension, Makati City', hours: 'Mon–Fri, 8:00 AM – 5:00 PM', openNow: false, mallDesk: false, services: ['MID / MDF'], url: 'https://pagibigfund.gov.ph', pinX: 195, pinY: 160 }
+      ],
+      'Pasig': [
+        { id: 'psg-1', name: 'DFA Consular Office — SM Megamall', agency: 'DFA', distanceKm: 1.5, address: 'SM Megamall Bldg C, Ortigas, Pasig', hours: 'Mon–Fri, 9:00 AM – 5:00 PM', openNow: true, mallDesk: true, services: ['Passport'], url: 'https://passport.gov.ph', pinX: 160, pinY: 75 },
+        { id: 'psg-2', name: 'LTO Pasig Licensing Extension', agency: 'LTO', distanceKm: 2.4, address: 'Caruncho Ave, Pasig City', hours: 'Mon–Fri, 8:00 AM – 5:00 PM', openNow: true, mallDesk: false, services: ['License Renewal'], url: 'https://lto.gov.ph', pinX: 270, pinY: 135 }
+      ],
+      'Cebu City': [
+        { id: 'ceb-1', name: 'DFA Consular Office — Pacific Mall Cebu', agency: 'DFA', distanceKm: 1.7, address: 'Pacific Mall, Mandaue / Metro Cebu', hours: 'Mon–Fri, 9:00 AM – 5:00 PM', openNow: true, mallDesk: true, services: ['Passport'], url: 'https://passport.gov.ph', pinX: 140, pinY: 90 },
+        { id: 'ceb-2', name: 'PSA CRS Outlet Cebu', agency: 'PSA', distanceKm: 2.3, address: 'Colon / Osmeña Blvd, Cebu City', hours: 'Mon–Fri, 8:00 AM – 5:00 PM', openNow: true, mallDesk: false, services: ['Birth Certificate', 'PhilSys'], url: 'https://psa.gov.ph', pinX: 265, pinY: 120 }
+      ],
+      'Davao City': [
+        { id: 'dvo-1', name: 'DFA Consular Office — SM City Davao', agency: 'DFA', distanceKm: 1.6, address: 'SM City Davao, Ecoland, Davao City', hours: 'Mon–Fri, 9:00 AM – 5:00 PM', openNow: true, mallDesk: true, services: ['Passport'], url: 'https://passport.gov.ph', pinX: 150, pinY: 100 },
+        { id: 'dvo-2', name: 'NBI Southeastern Mindanao Office', agency: 'NBI', distanceKm: 2.5, address: 'J.P. Laurel Ave, Bajada, Davao City', hours: 'Mon–Fri, 8:00 AM – 5:00 PM', openNow: true, mallDesk: false, services: ['NBI Clearance'], url: 'https://clearance.nbi.gov.ph', pinX: 275, pinY: 80 }
+      ]
+    };
+
+    // =========================================================
+    // 3. OFFICIAL RESOURCES DIRECTORY
+    // =========================================================
+    const OFFICIAL_RESOURCES = [
+      {
+        category: 'Identity & Civil Registry',
+        items: [
+          { name: 'PhilSys National ID', url: 'https://philsys.gov.ph', desc: 'Official Philippine Identification System portal and registration centers.', hotline: '1388 (PSA)' },
+          { name: 'PSA Civil Registry', url: 'https://psa.gov.ph', desc: 'Official Philippine Statistics Authority site for birth & marriage certificates.', hotline: '(02) 8462-6600' },
+          { name: 'DFA Passport Appointment', url: 'https://passport.gov.ph', desc: 'Official Department of Foreign Affairs online passport appointment system.', hotline: '(02) 8234-3488' },
+          { name: 'COMELEC Voter Portal', url: 'https://comelec.gov.ph', desc: 'Official Commission on Elections schedules, forms, and precinct finder.', hotline: '(02) 8527-5585' }
+        ]
+      },
+      {
+        category: 'Clearances & Licensing',
+        items: [
+          { name: 'NBI Clearance Online', url: 'https://clearance.nbi.gov.ph', desc: 'Official National Bureau of Investigation appointment & renewal portal.', hotline: '(02) 8523-8231' },
+          { name: 'LTO & LTMS Portal', url: 'https://lto.gov.ph', desc: 'Land Transportation Office licensing, CDE online exam, and motor vehicle info.', hotline: '1342' },
+          { name: 'PNP Official Portal', url: 'https://pnp.gov.ph', desc: 'Philippine National Police official portal and NPCS links.', hotline: '911 / (02) 8723-0401' }
+        ]
+      },
+      {
+        category: 'Taxes, Health & Benefits',
+        items: [
+          { name: 'BIR & ORUS System', url: 'https://bir.gov.ph', desc: 'Bureau of Internal Revenue TIN registration, forms, and RDO finder.', hotline: '(02) 8538-3200' },
+          { name: 'PhilHealth Member Portal', url: 'https://philhealth.gov.ph', desc: 'Philippine Health Insurance Corp. registration and MDR inquiries.', hotline: '(02) 8662-2588' },
+          { name: 'SSS Online (My.SSS)', url: 'https://sss.gov.ph', desc: 'Social Security System number application and member portal.', hotline: '1455' },
+          { name: 'Virtual Pag-IBIG', url: 'https://pagibigfund.gov.ph', desc: 'Pag-IBIG Fund MID registration and member savings portal.', hotline: '(02) 8724-4244' }
+        ]
+      }
+    ];
+
+    // =========================================================
+    // 4. APPLICATION STATE (with safe localStorage persistence)
+    // =========================================================
+    const DEFAULT_STATE = {
+      started: true,
+      activeTab: 'home',
+      subView: null, // 'detail' | 'step' | 'checklist' | null
+      activeProcedureId: 'philsys',
+      stepIndexByProc: { philsys: 1 },
+      checklistByProc: { philsys: [0] },
+      completedProcs: [],
+      selectedCategory: 'All',
+      selectedCity: 'Quezon City',
+      officeFilter: 'All Branches',
+      selectedOfficeId: null,
+      language: 'en',
+      textScale: 'md',
+      desktopExpanded: false
+    };
+
+    let state = loadState();
+
+    function loadState() {
+      try {
+        const raw = localStorage.getItem('gabaygo_home_state_v1');
+        if (raw) return { ...DEFAULT_STATE, ...JSON.parse(raw) };
+      } catch (e) {}
+      return { ...DEFAULT_STATE };
+    }
+
+    function saveState() {
+      try {
+        localStorage.setItem('gabaygo_state_v1', JSON.stringify(state));
+      } catch (e) {}
+    }
+
+    // =========================================================
+    // 5. LANGUAGE & ACCESSIBILITY HELPERS
+    // =========================================================
+    const I18N = {
+      en: {
+        disclaimerShort: 'Educational guide only — not an official PH government agency.',
+        homeEyebrow: 'First-Time Applicant Guide',
+        homeGreeting: 'What would you like to accomplish today?',
+        continueLabel: 'Continue Your Guide',
+        resumeStepBtn: 'Resume Step Guide'
+      },
+      taglish: {
+        disclaimerShort: 'Gabay pang-edukasyon lang — hindi ito opisyal na ahensya ng gobyerno.',
+        homeEyebrow: 'Gabay para sa First-Time Applicants',
+        homeGreeting: 'Ano ang gusto mong asikasuhin ngayon?',
+        continueLabel: 'Ituloy ang Iyong Gabay',
+        resumeStepBtn: 'Ituloy ang Step Guide'
+      }
+    };
+
+    function setLanguage(lang) {
+      state.language = lang;
+      saveState();
+      applyTranslations();
+      updateSettingsButtons();
+    }
+
+    function applyTranslations() {
+      const dict = I18N[state.language] || I18N.en;
+      document.querySelectorAll('[data-i18n]').forEach(el => {
+        const key = el.getAttribute('data-i18n');
+        if (dict[key]) el.textContent = dict[key];
+      });
+    }
+
+    function setTextScale(scale) {
+      state.textScale = scale;
+      document.documentElement.setAttribute('data-text-scale', scale);
+      saveState();
+      updateSettingsButtons();
+    }
+
+    function toggleViewportMode() {
+      state.desktopExpanded = !state.desktopExpanded;
+      const frame = document.getElementById('phone-frame');
+      const grid = document.getElementById('procedures-grid');
+      const label = document.getElementById('viewport-toggle-label');
+      const icon = document.getElementById('viewport-toggle-icon');
+
+      if (state.desktopExpanded) {
+        frame.classList.remove('max-w-[430px]');
+        frame.classList.add('max-w-4xl');
+        grid.classList.remove('grid-cols-1');
+        grid.classList.add('grid-cols-1', 'md:grid-cols-2');
+        label.textContent = 'Switch to Phone Frame';
+        icon.textContent = 'smartphone';
+      } else {
+        frame.classList.add('max-w-[430px]');
+        frame.classList.remove('max-w-4xl');
+        grid.classList.remove('md:grid-cols-2');
+        label.textContent = 'Expand Desktop View';
+        icon.textContent = 'desktop_windows';
+      }
+      saveState();
+    }
+
+    function updateSettingsButtons() {
+      document.querySelectorAll('[data-scale-btn]').forEach(btn => {
+        const active = btn.getAttribute('data-scale-btn') === state.textScale;
+        btn.className = active
+          ? 'px-gutter-sm py-gutter-xs rounded-sm font-label text-label-sm bg-light-primary-container text-light-on-primary-container'
+          : 'px-gutter-sm py-gutter-xs rounded-sm font-label text-label-sm text-light-on-surface-variant hover:text-light-on-surface';
+      });
+      document.querySelectorAll('[data-lang-btn]').forEach(btn => {
+        const active = btn.getAttribute('data-lang-btn') === state.language;
+        btn.className = active
+          ? 'px-gutter-md py-gutter-xs rounded-sm font-label text-label-sm bg-light-primary-container text-light-on-primary-container'
+          : 'px-gutter-md py-gutter-xs rounded-sm font-label text-label-sm text-light-on-surface-variant hover:text-light-on-surface';
+      });
+    }
+
+    // =========================================================
+    // 6. NAVIGATION & ROUTING
+    // =========================================================
+    function enterApp() {
+      state.started = true;
+      state.activeTab = 'home';
+      state.subView = null;
+      saveState();
+      renderApp();
+    }
+
+    function switchTab(tab) {
+      state.activeTab = tab;
+      state.subView = null;
+      saveState();
+      renderApp();
+    }
+
+    function openGuideDetail(procId) {
+      state.activeProcedureId = procId;
+      state.activeTab = 'home';
+      state.subView = 'detail';
+      saveState();
+      renderApp();
+    }
+
+    function openStepGuide(procId) {
+      state.activeProcedureId = procId;
+      if (state.stepIndexByProc[procId] === undefined) {
+        state.stepIndexByProc[procId] = 0;
+      }
+      state.activeTab = 'home';
+      state.subView = 'step';
+      saveState();
+      renderApp();
+    }
+
+    function openChecklist(procId) {
+      state.activeProcedureId = procId;
+      if (!state.checklistByProc[procId]) {
+        state.checklistByProc[procId] = [];
+      }
+      state.activeTab = 'home';
+      state.subView = 'checklist';
+      saveState();
+      renderApp();
+    }
+
+    function openOfficesForProcedure(procId) {
+      const proc = PROCEDURES.find(p => p.id === procId);
+      state.activeTab = 'offices';
+      state.subView = null;
+      saveState();
+      renderApp();
+      if (proc) {
+        const searchInput = document.getElementById('office-search');
+        searchInput.value = proc.agency.split(' ')[0];
+        renderOffices();
+      }
+    }
+
+    function openOfficesForActive() {
+      openOfficesForProcedure(state.activeProcedureId);
+    }
+
+    function resumeActiveGuide() {
+      openStepGuide(state.activeProcedureId);
+    }
+
+    function goBack() {
+      if (state.subView === 'step' || state.subView === 'checklist') {
+        state.subView = 'detail';
+      } else {
+        state.subView = null;
+      }
+      saveState();
+      renderApp();
+    }
+
+    function renderApp() {
+      const welcome = document.getElementById('screen-welcome');
+      const shell = document.getElementById('main-shell');
+
+      if (!state.started) {
+        welcome.hidden = false;
+        shell.hidden = true;
+        return;
+      }
+
+      welcome.hidden = true;
+      shell.hidden = false;
+
+      // Hide all views
+      ['view-home', 'view-guide-detail', 'view-step-guide', 'view-checklist', 'view-offices', 'view-resources', 'view-progress', 'view-profile'].forEach(id => {
+        document.getElementById(id).hidden = true;
+      });
+
+      const backBtn = document.getElementById('header-back-btn');
+      const headerTitle = document.getElementById('header-title');
+
+      if (state.subView === 'detail') {
+        document.getElementById('view-guide-detail').hidden = false;
+        backBtn.hidden = false;
+        headerTitle.textContent = 'Guide Details';
+        renderGuideDetail();
+      } else if (state.subView === 'step') {
+        document.getElementById('view-step-guide').hidden = false;
+        backBtn.hidden = false;
+        headerTitle.textContent = 'Interactive Step Guide';
+        renderStepGuide();
+      } else if (state.subView === 'checklist') {
+        document.getElementById('view-checklist').hidden = false;
+        backBtn.hidden = false;
+        headerTitle.textContent = 'Requirements Checklist';
+        renderChecklist();
+      } else {
+        backBtn.hidden = true;
+        headerTitle.textContent = 'GabayGo';
+        document.getElementById(`view-${state.activeTab}`).hidden = false;
+
+        if (state.activeTab === 'home') renderHome();
+        if (state.activeTab === 'offices') renderOffices();
+        if (state.activeTab === 'resources') renderResources();
+        if (state.activeTab === 'progress') renderProgress();
+      }
+
+      // Update bottom nav active state
+      document.querySelectorAll('[data-nav-tab]').forEach(btn => {
+        const isActive = btn.getAttribute('data-nav-tab') === state.activeTab;
+        btn.className = isActive
+          ? 'flex flex-col items-center justify-center min-h-[52px] rounded-md text-light-primary-container bg-light-secondary-container/50 transition-colors duration-state-change'
+          : 'flex flex-col items-center justify-center min-h-[52px] rounded-md text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change';
+      });
+
+      document.getElementById('main-content').scrollTop = 0;
+    }
+
+    // =========================================================
+    // 7. HOME DASHBOARD RENDERING
+    // =========================================================
+    function getProcedureProgress(procId) {
+      const proc = PROCEDURES.find(p => p.id === procId);
+      if (!proc) return 0;
+      const stepIdx = state.stepIndexByProc[procId] ?? -1;
+      const checkedCount = (state.checklistByProc[procId] || []).length;
+      const totalUnits = proc.steps.length + proc.checklist.length;
+      const doneSteps = stepIdx >= 0 ? Math.min(stepIdx + 1, proc.steps.length) : 0;
+      return Math.round(((doneSteps + checkedCount) / totalUnits) * 100);
+    }
+
+    function renderHome() {
+      // Update Continue Your Guide card
+      const activeProc = PROCEDURES.find(p => p.id === state.activeProcedureId) || PROCEDURES[0];
+      const pct = getProcedureProgress(activeProc.id);
+      document.getElementById('continue-title').textContent = activeProc.title;
+      document.getElementById('continue-percent').textContent = `${pct}%`;
+      document.getElementById('continue-bar').style.width = `${pct}%`;
+
+      // Render Category Pills
+      const categories = [
+        { key: 'All', label: 'All (12)' },
+        { key: 'Identity & Civil', label: 'Identity & Civil' },
+        { key: 'Clearances', label: 'Clearances' },
+        { key: 'Taxes & Benefits', label: 'Taxes & Benefits' },
+        { key: 'Driving', label: 'Driving' }
+      ];
+
+      document.getElementById('category-pills').innerHTML = categories.map(cat => {
+        const active = state.selectedCategory === cat.key;
+        const cls = active
+          ? 'shrink-0 min-h-[38px] px-gutter-md py-gutter-xs rounded-full bg-light-primary-container text-light-on-primary-container font-label text-label-md transition-colors duration-state-change'
+          : 'shrink-0 min-h-[38px] px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface-variant font-label text-label-md hover:bg-light-surface-container-low transition-colors duration-state-change';
+        return `<button type="button" role="tab" aria-selected="${active}" onclick="selectCategory('${cat.key}')" class="${cls}"><span data-design-text-token="label-md">${cat.label}</span></button>`;
+      }).join('');
+
+      filterProcedures();
+    }
+
+    function selectCategory(cat) {
+      state.selectedCategory = cat;
+      saveState();
+      renderHome();
+    }
+
+    function resetProcedureFilters() {
+      state.selectedCategory = 'All';
+      document.getElementById('procedure-search').value = '';
+      renderHome();
+    }
+
+    function filterProcedures() {
+      const query = (document.getElementById('procedure-search').value || '').trim().toLowerCase();
+      const filtered = PROCEDURES.filter(p => {
+        const matchesCat = state.selectedCategory === 'All' || p.category === state.selectedCategory;
+        const matchesQuery = !query ||
+          p.title.toLowerCase().includes(query) ||
+          p.agency.toLowerCase().includes(query) ||
+          p.category.toLowerCase().includes(query) ||
+          p.summary.toLowerCase().includes(query);
+        return matchesCat && matchesQuery;
+      });
+
+      const grid = document.getElementById('procedures-grid');
+      const empty = document.getElementById('procedures-empty');
+
+      if (filtered.length === 0) {
+        grid.innerHTML = '';
+        empty.hidden = false;
+        return;
+      }
+
+      empty.hidden = true;
+      grid.innerHTML = filtered.map(proc => `
+        <article
+          data-component-id="card-action"
+          data-component-type="card"
+          data-component-variant="action"
+          class="bg-light-surface-container-lowest rounded-lg p-gutter-lg border border-light-outline-variant shadow-sm flex flex-col justify-between gap-gutter-md"
+        >
+          <div class="flex flex-col gap-gutter-sm">
+            <header class="flex items-start justify-between gap-gutter-sm">
+              <div class="flex items-center gap-gutter-sm">
+                <div class="w-10 h-10 rounded-md bg-light-secondary-container text-light-secondary flex items-center justify-center shrink-0">
+                  <span class="material-symbols-outlined text-[22px]" aria-hidden="true">${proc.icon}</span>
+                </div>
+                <div>
+                  <h3 class="font-title text-title-md text-light-on-surface leading-snug" data-design-text-token="title-md">${proc.title}</h3>
+                  <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">${proc.readTime}</p>
+                </div>
+              </div>
+              <span class="shrink-0 px-gutter-sm py-gutter-xs rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm" data-design-text-token="label-sm">${proc.agency}</span>
+            </header>
+            <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">${proc.summary}</p>
+          </div>
+          <footer class="flex items-center gap-gutter-sm pt-gutter-xs">
+            <button type="button" onclick="openOfficesForProcedure('${proc.id}')" class="min-h-[44px] px-gutter-md py-gutter-sm rounded-md bg-light-surface-container-low text-light-primary font-label text-label-md hover:bg-light-surface-container inline-flex items-center justify-center gap-gutter-xs transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">location_on</span>
+              <span data-design-text-token="label-md">Find Offices</span>
+            </button>
+            <button type="button" onclick="openGuideDetail('${proc.id}')" class="flex-1 min-h-[44px] px-gutter-md py-gutter-sm rounded-md bg-light-primary-container text-light-on-primary-container font-label text-label-md hover:bg-light-primary transition-colors duration-state-change">
+              <span data-design-text-token="label-md">View Guide</span>
+            </button>
+          </footer>
+        </article>
+      `).join('');
+    }
+
+    // =========================================================
+    // 8. GUIDE DETAILS SCREEN
+    // =========================================================
+    function renderGuideDetail() {
+      const proc = PROCEDURES.find(p => p.id === state.activeProcedureId) || PROCEDURES[0];
+      const container = document.getElementById('guide-detail-content');
+
+      container.innerHTML = `
+        <div class="bg-light-surface-container-lowest rounded-lg p-gutter-lg border border-light-outline-variant shadow-sm flex flex-col gap-gutter-md">
+          <div class="flex flex-wrap items-center gap-gutter-xs">
+            <span class="px-gutter-sm py-gutter-xs rounded-full bg-light-primary text-light-on-primary font-label text-label-sm" data-design-text-token="label-sm">${proc.agency}</span>
+            <span class="px-gutter-sm py-gutter-xs rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm" data-design-text-token="label-sm">🇵🇭 Philippines</span>
+            <span class="px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container-low text-light-on-surface-variant font-label text-label-sm" data-design-text-token="label-sm">${proc.verifiedDate}</span>
+            <span class="px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container-low text-light-on-surface-variant font-label text-label-sm" data-design-text-token="label-sm">${proc.readTime}</span>
+          </div>
+
+          <h2 class="font-headline text-headline-lg text-light-on-surface text-balance" data-design-text-token="headline-lg">${proc.title}</h2>
+          <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">${proc.summary}</p>
+
+          <div class="flex flex-col gap-gutter-sm pt-gutter-xs">
+            <button type="button" onclick="openStepGuide('${proc.id}')" class="w-full min-h-[48px] px-gutter-lg py-gutter-md rounded-md bg-light-primary-container text-light-on-primary-container font-label text-label-lg hover:bg-light-primary inline-flex items-center justify-center gap-gutter-sm transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-[20px]" aria-hidden="true">play_circle</span>
+              <span data-design-text-token="label-lg">Start Interactive Guide</span>
+            </button>
+            <button type="button" onclick="openChecklist('${proc.id}')" class="w-full min-h-[44px] px-gutter-lg py-gutter-sm rounded-md bg-light-surface-container-lowest text-light-primary border border-light-outline-variant font-label text-label-lg hover:bg-light-surface-container-low inline-flex items-center justify-center gap-gutter-sm transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-[20px]" aria-hidden="true">checklist</span>
+              <span data-design-text-token="label-lg">View Requirements Checklist</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Prominent Find Nearby Offices Banner -->
+        <div class="bg-light-secondary-container rounded-lg p-gutter-lg border border-light-outline-variant flex items-center justify-between gap-gutter-md">
+          <div>
+            <h3 class="font-title text-title-md text-light-on-secondary-container" data-design-text-token="title-md">Need to visit a branch?</h3>
+            <p class="font-body text-body-sm text-light-on-secondary-container" data-design-text-token="body-sm">Locate nearby ${proc.agency} offices and mall desks.</p>
+          </div>
+          <button type="button" onclick="openOfficesForProcedure('${proc.id}')" class="shrink-0 min-h-[44px] px-gutter-md py-gutter-sm rounded-md bg-light-primary text-light-on-primary font-label text-label-md inline-flex items-center gap-gutter-xs">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">location_on</span>
+            <span data-design-text-token="label-md">Find Nearby Offices</span>
+          </button>
+        </div>
+
+        <!-- Numbered Steps Overview -->
+        <div class="bg-light-surface-container-lowest rounded-lg p-gutter-lg border border-light-outline-variant shadow-sm flex flex-col gap-gutter-md">
+          <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Overview of Steps (${proc.steps.length})</h3>
+          <ol class="flex flex-col gap-gutter-md">
+            ${proc.steps.map((s, idx) => `
+              <li class="flex items-start gap-gutter-md">
+                <span class="w-7 h-7 rounded-full bg-light-primary-container text-light-on-primary-container font-label text-label-sm flex items-center justify-center shrink-0 tabular-nums">${idx + 1}</span>
+                <div>
+                  <p class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">${s.title}</p>
+                  <p class="font-body text-body-sm text-light-on-surface-variant text-pretty" data-design-text-token="body-sm">${s.text}</p>
+                </div>
+              </li>
+            `).join('')}
+          </ol>
+        </div>
+
+        <!-- Official & Trusted Resource Links -->
+        <div class="bg-light-surface-container-lowest rounded-lg p-gutter-lg border border-light-outline-variant shadow-sm flex flex-col gap-gutter-sm">
+          <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Official &amp; Trusted Resource Links</h3>
+          <a href="${proc.portalUrl}" target="_blank" rel="noopener noreferrer" class="flex items-center justify-between p-gutter-md rounded-md bg-light-surface-container-low hover:bg-light-surface-container transition-colors duration-state-change">
+            <div class="flex items-center gap-gutter-sm">
+              <span class="material-symbols-outlined text-light-primary-container text-[20px]" aria-hidden="true">verified</span>
+              <span class="font-label text-label-md text-light-primary" data-design-text-token="label-md">${proc.portalLabel}</span>
+            </div>
+            <span class="material-symbols-outlined text-light-primary text-[18px]" aria-hidden="true">open_in_new</span>
+          </a>
+        </div>
+      `;
+    }
+
+    // =========================================================
+    // 9. STEP-BY-STEP INTERACTIVE GUIDE
+    // =========================================================
+    function renderStepGuide() {
+      const proc = PROCEDURES.find(p => p.id === state.activeProcedureId) || PROCEDURES[0];
+      const idx = Math.min(state.stepIndexByProc[proc.id] ?? 0, proc.steps.length - 1);
+      const step = proc.steps[idx];
+      const pct = Math.round(((idx + 1) / proc.steps.length) * 100);
+      const isLast = idx === proc.steps.length - 1;
+
+      document.getElementById('step-guide-content').innerHTML = `
+        <div class="flex flex-col gap-gutter-xs">
+          <div class="flex items-center justify-between">
+            <span class="font-label text-label-md text-light-primary-container" data-design-text-token="label-md">${proc.title}</span>
+            <span class="font-label text-label-md text-light-on-surface tabular-nums" data-design-text-token="label-md">Step ${idx + 1} of ${proc.steps.length}</span>
+          </div>
+          <div class="w-full h-2.5 rounded-full bg-light-surface-container overflow-hidden">
+            <div class="h-full bg-light-primary-container rounded-full transition-all duration-surface-enter" style="width: ${pct}%"></div>
+          </div>
+        </div>
+
+        <article class="bg-light-surface-container-lowest rounded-lg p-gutter-xl border border-light-outline-variant shadow-sm flex flex-col gap-gutter-md">
+          <span class="self-start px-gutter-sm py-gutter-xs rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm" data-design-text-token="label-sm">${step.phase}</span>
+          <h2 class="font-headline text-headline-lg text-light-on-surface text-balance" data-design-text-token="headline-lg">${step.title}</h2>
+          <p class="font-body text-body-lg text-light-on-surface-variant text-pretty" data-design-text-token="body-lg">${step.text}</p>
+
+          <!-- Important Reminder / Pro Tip Callout -->
+          <div class="bg-warning-container text-on-warning-container rounded-md p-gutter-md flex items-start gap-gutter-sm mt-gutter-xs">
+            <span class="material-symbols-outlined text-[20px] shrink-0 mt-0.5" aria-hidden="true">lightbulb</span>
+            <div>
+              <p class="font-label text-label-md" data-design-text-token="label-md">Important Reminder / Pro Tip</p>
+              <p class="font-body text-body-sm text-pretty" data-design-text-token="body-sm">${step.tip}</p>
+            </div>
+          </div>
+        </article>
+
+        <!-- Quick Find Offices Card -->
+        <div class="bg-light-surface-container-lowest rounded-lg p-gutter-md border border-light-outline-variant flex items-center justify-between gap-gutter-sm">
+          <div class="flex items-center gap-gutter-sm">
+            <span class="material-symbols-outlined text-light-primary-container text-[22px]" aria-hidden="true">location_on</span>
+            <div>
+              <p class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Find ${proc.agency} Offices</p>
+              <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Check requirements on official agency portals.</p>
+            </div>
+          </div>
+          <button type="button" onclick="openOfficesForProcedure('${proc.id}')" class="min-h-[40px] px-gutter-md py-gutter-xs rounded-md bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm">
+            <span data-design-text-token="label-sm">Offices</span>
+          </button>
+        </div>
+
+        <!-- Navigation Buttons -->
+        <div class="flex items-center gap-gutter-sm pt-gutter-xs">
+          <button type="button" onclick="prevStep()" ${idx === 0 ? 'disabled' : ''} class="min-h-[48px] px-gutter-lg py-gutter-sm rounded-md border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-label text-label-lg disabled:opacity-40">
+            <span data-design-text-token="label-lg">Previous</span>
+          </button>
+          <button type="button" onclick="nextStep()" class="flex-1 min-h-[48px] px-gutter-lg py-gutter-sm rounded-md bg-light-primary-container text-light-on-primary-container font-label text-label-lg hover:bg-light-primary transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">${isLast ? 'Go to Checklist' : 'Next Step'}</span>
+          </button>
+        </div>
+      `;
+    }
+
+    function prevStep() {
+      const id = state.activeProcedureId;
+      const cur = state.stepIndexByProc[id] ?? 0;
+      if (cur > 0) {
+        state.stepIndexByProc[id] = cur - 1;
+        saveState();
+        renderStepGuide();
+      }
+    }
+
+    function nextStep() {
+      const proc = PROCEDURES.find(p => p.id === state.activeProcedureId);
+      const cur = state.stepIndexByProc[proc.id] ?? 0;
+      if (cur < proc.steps.length - 1) {
+        state.stepIndexByProc[proc.id] = cur + 1;
+        saveState();
+        renderStepGuide();
+      } else {
+        openChecklist(proc.id);
+      }
+    }
+
+    // =========================================================
+    // 10. REQUIREMENTS CHECKLIST SCREEN
+    // =========================================================
+    let showRemainingOnly = false;
+
+    function toggleRemainingOnly() {
+      showRemainingOnly = !showRemainingOnly;
+      renderChecklist();
+    }
+
+    function toggleChecklistItem(procId, itemIdx) {
+      const list = state.checklistByProc[procId] || [];
+      const pos = list.indexOf(itemIdx);
+      if (pos >= 0) {
+        list.splice(pos, 1);
+      } else {
+        list.push(itemIdx);
+      }
+      state.checklistByProc[procId] = list;
+
+      const proc = PROCEDURES.find(p => p.id === procId);
+      if (list.length === proc.checklist.length && !state.completedProcs.includes(procId)) {
+        state.completedProcs.push(procId);
+      } else if (list.length < proc.checklist.length) {
+        state.completedProcs = state.completedProcs.filter(id => id !== procId);
+      }
+
+      saveState();
+      renderChecklist();
+    }
+
+    function renderChecklist() {
+      const proc = PROCEDURES.find(p => p.id === state.activeProcedureId) || PROCEDURES[0];
+      const checked = state.checklistByProc[proc.id] || [];
+      const total = proc.checklist.length;
+      const pct = Math.round((checked.length / total) * 100);
+
+      const itemsHtml = proc.checklist.map((label, idx) => {
+        const isDone = checked.includes(idx);
+        if (showRemainingOnly && isDone) return '';
+        return `
+          <label class="flex items-start gap-gutter-md p-gutter-md rounded-md bg-light-surface-container-lowest border border-light-outline-variant cursor-pointer hover:border-light-primary-container transition-colors duration-state-change">
+            <input type="checkbox" ${isDone ? 'checked' : ''} onchange="toggleChecklistItem('${proc.id}', ${idx})" class="mt-0.5 w-5 h-5 rounded-sm border-light-outline text-light-primary-container focus:ring-light-primary-container">
+            <span class="font-body text-body-md ${isDone ? 'line-through text-light-outline' : 'text-light-on-surface'}" data-design-text-token="body-md">${label}</span>
+          </label>
+        `;
+      }).join('');
+
+      document.getElementById('checklist-content').innerHTML = `
+        <div class="bg-light-surface-container-lowest rounded-lg p-gutter-lg border border-light-outline-variant shadow-sm flex flex-col gap-gutter-md">
+          <div class="flex items-start justify-between gap-gutter-sm">
+            <div>
+              <span class="font-label text-label-sm text-light-primary-container" data-design-text-token="label-sm">${proc.agency}</span>
+              <h2 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">${proc.title}</h2>
+            </div>
+            <span class="font-label text-label-md text-light-primary tabular-nums" data-design-text-token="label-md">${checked.length} / ${total} Completed</span>
+          </div>
+
+          <div class="w-full h-2.5 rounded-full bg-light-surface-container overflow-hidden">
+            <div class="h-full bg-success rounded-full transition-all duration-surface-enter" style="width: ${pct}%"></div>
+          </div>
+
+          <div class="flex items-center justify-between pt-gutter-xs">
+            <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Show Remaining Only</span>
+            <button type="button" role="switch" aria-checked="${showRemainingOnly}" onclick="toggleRemainingOnly()" class="min-h-[36px] px-gutter-md py-gutter-xs rounded-full font-label text-label-sm ${showRemainingOnly ? 'bg-light-primary-container text-light-on-primary-container' : 'bg-light-surface-container-low text-light-on-surface-variant'}">
+              <span data-design-text-token="label-sm">${showRemainingOnly ? 'On' : 'Off'}</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="flex flex-col gap-gutter-sm">
+          ${itemsHtml || `<div class="bg-success-container text-on-success-container rounded-lg p-gutter-lg text-center font-label text-label-lg" data-design-text-token="label-lg">All preparation items checked!</div>`}
+        </div>
+
+        <div class="bg-light-surface-container-low rounded-lg p-gutter-md border border-light-outline-variant flex items-start gap-gutter-sm">
+          <span class="material-symbols-outlined text-light-on-surface-variant text-[20px] shrink-0 mt-0.5" aria-hidden="true">info</span>
+          <p class="font-body text-body-sm text-light-on-surface-variant text-pretty" data-design-text-token="body-sm">
+            Checking all items helps you prepare thoroughly, but does not guarantee government approval. Always confirm final requirements on <span class="font-mono text-mono-sm">${proc.portalUrl.replace('https://', '')}</span>.
+          </p>
+        </div>
+
+        <button type="button" onclick="openOfficesForProcedure('${proc.id}')" class="w-full min-h-[48px] px-gutter-lg py-gutter-md rounded-md bg-light-primary-container text-light-on-primary-container font-label text-label-lg inline-flex items-center justify-center gap-gutter-sm">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">location_on</span>
+          <span data-design-text-token="label-lg">Find Nearby Offices</span>
+        </button>
+      `;
+    }
+
+    // =========================================================
+    // 11. NEARBY OFFICES & VECTOR MAP
+    // =========================================================
+    function requestGpsLocation() {
+      const statusEl = document.getElementById('location-status-text');
+      if (navigator.geolocation) {
+        statusEl.textContent = 'Requesting GPS permission...';
+        navigator.geolocation.getCurrentPosition(
+          () => {
+            statusEl.textContent = `GPS active — showing sample branches near ${state.selectedCity}.`;
+          },
+          () => {
+            statusEl.textContent = `GPS unavailable or denied — using manual city: ${state.selectedCity}.`;
+          },
+          { timeout: 3000 }
+        );
+      } else {
+        statusEl.textContent = `Showing demonstration branches in ${state.selectedCity}.`;
+      }
+    }
+
+    function changeCity(city) {
+      state.selectedCity = city;
+      state.selectedOfficeId = null;
+      document.getElementById('location-status-text').textContent = `Showing demonstration branches in ${city}.`;
+      saveState();
+      renderOffices();
+    }
+
+    function selectOfficeFilter(filter) {
+      state.officeFilter = filter;
+      saveState();
+      renderOffices();
+    }
+
+    function selectMapPin(officeId) {
+      state.selectedOfficeId = officeId;
+      renderOffices();
+    }
+
+    function renderOffices() {
+      const city = state.selectedCity;
+      document.getElementById('city-selector').value = city;
+      document.getElementById('map-city-label').textContent = `${city} Map Preview (Demo)`;
+
+      const filters = ['All Branches', 'Open Now', '< 3 km', 'Mall Desks'];
+      document.getElementById('office-filter-chips').innerHTML = filters.map(f => {
+        const active = state.officeFilter === f;
+        return `<button type="button" onclick="selectOfficeFilter('${f}')" class="shrink-0 min-h-[36px] px-gutter-md py-gutter-xs rounded-full font-label text-label-sm ${active ? 'bg-light-primary-container text-light-on-primary-container' : 'bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface-variant'}"><span data-design-text-token="label-sm">${f}</span></button>`;
+      }).join('');
+
+      const query = (document.getElementById('office-search').value || '').trim().toLowerCase();
+      const allOffices = OFFICES_BY_CITY[city] || OFFICES_BY_CITY['Quezon City'];
+
+      const filtered = allOffices.filter(o => {
+        if (state.officeFilter === 'Open Now' && !o.openNow) return false;
+        if (state.officeFilter === '< 3 km' && o.distanceKm >= 3) return false;
+        if (state.officeFilter === 'Mall Desks' && !o.mallDesk) return false;
+        if (query && !o.name.toLowerCase().includes(query) && !o.agency.toLowerCase().includes(query)) return false;
+        return true;
+      });
+
+      // Render Vector Map Pins
+      const pinsLayer = document.getElementById('map-pins-layer');
+      pinsLayer.innerHTML = filtered.map(o => {
+        const isSelected = state.selectedOfficeId === o.id;
+        const fill = isSelected ? '#1E3A8A' : '#2563EB';
+        return `
+          <g class="cursor-pointer" onclick="selectMapPin('${o.id}')" role="button" tabindex="0" aria-label="${o.name}">
+            <circle cx="${o.pinX}" cy="${o.pinY}" r="${isSelected ? 18 : 14}" fill="${fill}" fill-opacity="0.2"/>
+            <circle cx="${o.pinX}" cy="${o.pinY}" r="${isSelected ? 11 : 9}" fill="${fill}" stroke="#FFFFFF" stroke-width="2"/>
+            <text x="${o.pinX}" y="${o.pinY + 22}" text-anchor="middle" font-size="9" font-family="Plus Jakarta Sans, sans-serif" font-weight="700" fill="#0F172A">${o.agency}</text>
+          </g>
+        `;
+      }).join('');
+
+      // Render Office Cards
+      const listEl = document.getElementById('offices-list');
+      if (filtered.length === 0) {
+        listEl.innerHTML = `<div class="bg-light-surface-container-lowest rounded-lg p-gutter-lg border border-light-outline-variant text-center font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">No sample offices match your current filter.</div>`;
+        return;
+      }
+
+      listEl.innerHTML = filtered.map(o => {
+        const isSelected = state.selectedOfficeId === o.id;
+        return `
+          <article class="bg-light-surface-container-lowest rounded-lg p-gutter-lg border ${isSelected ? 'border-light-primary-container ring-2 ring-light-primary-container/20' : 'border-light-outline-variant'} shadow-sm flex flex-col gap-gutter-sm">
+            <div class="flex items-start justify-between gap-gutter-sm">
+              <div>
+                <div class="flex items-center gap-gutter-xs mb-gutter-xs">
+                  <span class="px-gutter-sm py-gutter-xs rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm" data-design-text-token="label-sm">${o.agency}</span>
+                  <span class="inline-flex items-center gap-gutter-xs font-label text-label-sm ${o.openNow ? 'text-success' : 'text-light-error'}" data-design-text-token="label-sm">
+                    <span class="w-2 h-2 rounded-full ${o.openNow ? 'bg-success' : 'bg-light-error'}"></span>
+                    ${o.openNow ? 'Open Now' : 'Closed'}
+                  </span>
+                </div>
+                <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">${o.name}</h3>
+              </div>
+              <span class="font-label text-label-sm text-light-primary tabular-nums shrink-0" data-design-text-token="label-sm">${o.distanceKm} km</span>
+            </div>
+
+            <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">${o.address}</p>
+            <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Hours: ${o.hours}</p>
+
+            <div class="flex flex-wrap gap-gutter-xs">
+              ${o.services.map(s => `<span class="px-gutter-sm py-gutter-xs rounded-sm bg-light-surface-container-low text-light-on-surface-variant font-label text-label-sm" data-design-text-token="label-sm">${s}</span>`).join('')}
+            </div>
+
+            <div class="flex items-center gap-gutter-sm pt-gutter-xs">
+              <a href="${o.url}" target="_blank" rel="noopener noreferrer" class="min-h-[44px] px-gutter-md py-gutter-sm rounded-md bg-light-surface-container-low text-light-primary font-label text-label-md inline-flex items-center gap-gutter-xs">
+                <span data-design-text-token="label-md">Official Site</span>
+                <span class="material-symbols-outlined text-[16px]" aria-hidden="true">open_in_new</span>
+              </a>
+              <button type="button" onclick="openDirectionsModal('${o.id}')" class="flex-1 min-h-[44px] px-gutter-md py-gutter-sm rounded-md bg-light-primary-container text-light-on-primary-container font-label text-label-md hover:bg-light-primary">
+                <span data-design-text-token="label-md">Get Directions</span>
+              </button>
+            </div>
+          </article>
+        `;
+      }).join('');
+    }
+
+    function openDirectionsModal(officeId) {
+      const all = OFFICES_BY_CITY[state.selectedCity] || [];
+      const office = all.find(o => o.id === officeId);
+      if (!office) return;
+
+      document.getElementById('dir-modal-title').textContent = office.name;
+      document.getElementById('dir-modal-subtitle').textContent = `${office.address} (${office.distanceKm} km away)`;
+      document.getElementById('dir-modal-body').innerHTML = `
+        <div class="bg-light-surface-container-low rounded-md p-gutter-md flex flex-col gap-gutter-xs">
+          <p class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Suggested Route Preview (Demo)</p>
+          <ol class="list-decimal pl-5 font-body text-body-sm text-light-on-surface-variant flex flex-col gap-gutter-xs">
+            <li>Head toward main thoroughfare in ${state.selectedCity}.</li>
+            <li>Continue ${office.distanceKm} km toward ${office.address}.</li>
+            <li>Arrive at ${office.name} (${office.hours}).</li>
+          </ol>
+        </div>
+      `;
+      document.getElementById('dir-google-maps-link').href = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(office.name + ' ' + office.address)}`;
+      document.getElementById('directions-modal').showModal();
+    }
+
+    // =========================================================
+    // 12. OFFICIAL RESOURCES HUB
+    // =========================================================
+    function renderResources() {
+      document.getElementById('resources-list').innerHTML = OFFICIAL_RESOURCES.map(group => `
+        <div class="flex flex-col gap-gutter-sm">
+          <h3 class="font-title text-title-md text-light-primary" data-design-text-token="title-md">${group.category}</h3>
+          <div class="flex flex-col gap-gutter-sm">
+            ${group.items.map(item => `
+              <a href="${item.url}" target="_blank" rel="noopener noreferrer" class="bg-light-surface-container-lowest rounded-lg p-gutter-md border border-light-outline-variant shadow-sm hover:border-light-primary-container transition-colors duration-state-change flex flex-col gap-gutter-xs">
+                <div class="flex items-center justify-between gap-gutter-sm">
+                  <span class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">${item.name}</span>
+                  <span class="material-symbols-outlined text-light-primary-container text-[18px]" aria-hidden="true">open_in_new</span>
+                </div>
+                <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">${item.desc}</p>
+                <div class="flex items-center justify-between pt-gutter-xs">
+                  <span class="font-mono text-mono-sm text-light-secondary">${item.url.replace('https://', '')}</span>
+                  <span class="font-mono text-mono-sm text-light-on-surface-variant">Hotline: ${item.hotline}</span>
+                </div>
+              </a>
+            `).join('')}
+          </div>
+        </div>
+      `).join('');
+    }
+
+    // =========================================================
+    // 13. MY PROGRESS SCREEN
+    // =========================================================
+    function renderProgress() {
+      const startedIds = Object.keys(state.stepIndexByProc).concat(Object.keys(state.checklistByProc));
+      const uniqueIds = [...new Set(startedIds)];
+      const completedCount = state.completedProcs.length;
+      const inProgressCount = uniqueIds.filter(id => !state.completedProcs.includes(id)).length;
+
+      document.getElementById('progress-inprogress-count').textContent = inProgressCount;
+      document.getElementById('progress-completed-count').textContent = completedCount;
+
+      const listEl = document.getElementById('progress-list');
+      if (uniqueIds.length === 0) {
+        listEl.innerHTML = `<div class="bg-light-surface-container-lowest rounded-lg p-gutter-lg border border-light-outline-variant text-center font-body text-body-md text-light-on-surface-variant">Start any guide to track your preparation progress here.</div>`;
+        return;
+      }
+
+      listEl.innerHTML = uniqueIds.map(id => {
+        const proc = PROCEDURES.find(p => p.id === id);
+        if (!proc) return '';
+        const pct = getProcedureProgress(id);
+        const isDone = state.completedProcs.includes(id);
+        return `
+          <article class="bg-light-surface-container-lowest rounded-lg p-gutter-lg border border-light-outline-variant shadow-sm flex flex-col gap-gutter-sm">
+            <div class="flex items-center justify-between gap-gutter-sm">
+              <div>
+                <span class="font-label text-label-sm ${isDone ? 'text-success' : 'text-light-primary-container'}" data-design-text-token="label-sm">${isDone ? 'Completed' : 'In Progress'}</span>
+                <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">${proc.title}</h3>
+              </div>
+              <span class="font-label text-label-md text-light-on-surface tabular-nums" data-design-text-token="label-md">${pct}%</span>
+            </div>
+            <div class="w-full h-2 rounded-full bg-light-surface-container overflow-hidden">
+              <div class="h-full ${isDone ? 'bg-success' : 'bg-light-primary-container'} rounded-full" style="width: ${pct}%"></div>
+            </div>
+            <div class="flex items-center gap-gutter-sm pt-gutter-xs">
+              <button type="button" onclick="openStepGuide('${proc.id}')" class="flex-1 min-h-[40px] px-gutter-md py-gutter-xs rounded-md bg-light-primary-container text-light-on-primary-container font-label text-label-sm">
+                <span data-design-text-token="label-sm">Resume Guide</span>
+              </button>
+              <button type="button" onclick="openChecklist('${proc.id}')" class="min-h-[40px] px-gutter-md py-gutter-xs rounded-md bg-light-surface-container-low text-light-primary font-label text-label-sm">
+                <span data-design-text-token="label-sm">Checklist</span>
+              </button>
+            </div>
+          </article>
+        `;
+      }).join('');
+    }
+
+    // =========================================================
+    // 14. PROFILE & SETTINGS ACTIONS
+    // =========================================================
+    function openAboutModal() {
+      document.getElementById('about-modal').showModal();
+    }
+
+    function submitReportForm(e) {
+      e.preventDefault();
+      document.getElementById('report-topic').value = '';
+      document.getElementById('report-notes').value = '';
+      document.getElementById('report-confirmation').hidden = false;
+    }
+
+    function resetPrototype() {
+      try {
+        localStorage.removeItem('gabaygo_state_v1');
+      } catch (e) {}
+      state = { ...DEFAULT_STATE };
+      setTextScale('md');
+      setLanguage('en');
+      renderApp();
+    }
+
+    // Initialize on load
+    setTextScale(state.textScale);
+    applyTranslations();
+    updateSettingsButtons();
+    renderApp();
+  </script>
+
+
+</body></html>

@@ -1,0 +1,6 @@
+{
+  "name": "GabayGo",
+  "description": "Your guide to real-life essentials in the Philippines — step-by-step procedure guides, interactive checklists, nearby office finder, and official .gov.ph resources.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
